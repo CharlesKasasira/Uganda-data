@@ -1,0 +1,1266 @@
+{
+  "country": "Uganda",
+  "dataset": "lower_administrative_units_summary",
+  "counts": {
+    "curated_district_level_units": 136,
+    "source_districts_available": 135,
+    "counties": 303,
+    "sub_counties": 2120,
+    "parishes": 10365,
+    "villages": 71250
+  },
+  "hierarchy": [
+    {
+      "level": 1,
+      "name": "district",
+      "note": "District-level units plus Kampala capital city in the curated project dataset."
+    },
+    {
+      "level": 2,
+      "name": "county",
+      "note": "Administrative unit under a district."
+    },
+    {
+      "level": 3,
+      "name": "sub_county",
+      "note": "Includes sub-counties, town councils, and related lower local government names as captured by the source."
+    },
+    {
+      "level": 4,
+      "name": "parish",
+      "note": "Administrative unit under a sub-county."
+    },
+    {
+      "level": 5,
+      "name": "village",
+      "note": "Lowest unit in this source snapshot."
+    }
+  ],
+  "source_gap_note": "The lower-administrative source snapshot does not include Terego.",
+  "district_summaries": [
+    {
+      "district": "Buikwe",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 13,
+      "parishes_count": 68,
+      "villages_count": 488
+    },
+    {
+      "district": "Bukomansimbi",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 6,
+      "parishes_count": 29,
+      "villages_count": 255
+    },
+    {
+      "district": "Butambala",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 6,
+      "parishes_count": 25,
+      "villages_count": 141
+    },
+    {
+      "district": "Buvuma",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 10,
+      "parishes_count": 38,
+      "villages_count": 209
+    },
+    {
+      "district": "Gomba",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 9,
+      "parishes_count": 49,
+      "villages_count": 292
+    },
+    {
+      "district": "Kalangala",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 7,
+      "parishes_count": 17,
+      "villages_count": 97
+    },
+    {
+      "district": "Kalungu",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 7,
+      "parishes_count": 39,
+      "villages_count": 281
+    },
+    {
+      "district": "Kampala",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 8,
+      "sub_counties_count": 9,
+      "parishes_count": 98,
+      "villages_count": 857
+    },
+    {
+      "district": "Kassanda",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 15,
+      "parishes_count": 95,
+      "villages_count": 614
+    },
+    {
+      "district": "Kayunga",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 13,
+      "parishes_count": 71,
+      "villages_count": 407
+    },
+    {
+      "district": "Kiboga",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 14,
+      "parishes_count": 58,
+      "villages_count": 280
+    },
+    {
+      "district": "Kyankwanzi",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 21,
+      "parishes_count": 117,
+      "villages_count": 497
+    },
+    {
+      "district": "Kyotera",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 14,
+      "parishes_count": 66,
+      "villages_count": 335
+    },
+    {
+      "district": "Luweero",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 14,
+      "parishes_count": 91,
+      "villages_count": 606
+    },
+    {
+      "district": "Lwengo",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 10,
+      "parishes_count": 47,
+      "villages_count": 455
+    },
+    {
+      "district": "Lyantonde",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 8,
+      "parishes_count": 30,
+      "villages_count": 215
+    },
+    {
+      "district": "Masaka",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 9,
+      "parishes_count": 39,
+      "villages_count": 356
+    },
+    {
+      "district": "Mityana",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 17,
+      "parishes_count": 90,
+      "villages_count": 612
+    },
+    {
+      "district": "Mpigi",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 9,
+      "parishes_count": 56,
+      "villages_count": 339
+    },
+    {
+      "district": "Mubende",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 18,
+      "parishes_count": 96,
+      "villages_count": 598
+    },
+    {
+      "district": "Mukono",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 18,
+      "parishes_count": 98,
+      "villages_count": 608
+    },
+    {
+      "district": "Nakaseke",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 15,
+      "parishes_count": 71,
+      "villages_count": 441
+    },
+    {
+      "district": "Nakasongola",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 13,
+      "parishes_count": 66,
+      "villages_count": 359
+    },
+    {
+      "district": "Rakai",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 12,
+      "parishes_count": 53,
+      "villages_count": 433
+    },
+    {
+      "district": "Sembabule",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 17,
+      "parishes_count": 66,
+      "villages_count": 504
+    },
+    {
+      "district": "Wakiso",
+      "region": "Central",
+      "lower_admin_source_available": true,
+      "counties_count": 8,
+      "sub_counties_count": 27,
+      "parishes_count": 147,
+      "villages_count": 720
+    },
+    {
+      "district": "Amuria",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 16,
+      "parishes_count": 89,
+      "villages_count": 495
+    },
+    {
+      "district": "Budaka",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 21,
+      "parishes_count": 76,
+      "villages_count": 323
+    },
+    {
+      "district": "Bududa",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 28,
+      "parishes_count": 161,
+      "villages_count": 1472
+    },
+    {
+      "district": "Bugiri",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 18,
+      "parishes_count": 97,
+      "villages_count": 469
+    },
+    {
+      "district": "Bugweri",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 6,
+      "parishes_count": 31,
+      "villages_count": 133
+    },
+    {
+      "district": "Bukedea",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 16,
+      "parishes_count": 152,
+      "villages_count": 336
+    },
+    {
+      "district": "Bukwo",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 18,
+      "parishes_count": 97,
+      "villages_count": 757
+    },
+    {
+      "district": "Bulambuli",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 26,
+      "parishes_count": 121,
+      "villages_count": 1313
+    },
+    {
+      "district": "Busia",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 21,
+      "parishes_count": 71,
+      "villages_count": 575
+    },
+    {
+      "district": "Butaleja",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 15,
+      "parishes_count": 76,
+      "villages_count": 456
+    },
+    {
+      "district": "Butebo",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 14,
+      "parishes_count": 61,
+      "villages_count": 338
+    },
+    {
+      "district": "Buyende",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 14,
+      "parishes_count": 71,
+      "villages_count": 521
+    },
+    {
+      "district": "Iganga",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 11,
+      "parishes_count": 53,
+      "villages_count": 228
+    },
+    {
+      "district": "Jinja",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 13,
+      "parishes_count": 58,
+      "villages_count": 405
+    },
+    {
+      "district": "Kaberamaido",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 18,
+      "parishes_count": 62,
+      "villages_count": 464
+    },
+    {
+      "district": "Kalaki",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 9,
+      "parishes_count": 30,
+      "villages_count": 215
+    },
+    {
+      "district": "Kaliro",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 15,
+      "parishes_count": 88,
+      "villages_count": 607
+    },
+    {
+      "district": "Kamuli",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 22,
+      "parishes_count": 91,
+      "villages_count": 774
+    },
+    {
+      "district": "Kapchorwa",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 15,
+      "parishes_count": 85,
+      "villages_count": 641
+    },
+    {
+      "district": "Kapelebyong",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 7,
+      "parishes_count": 37,
+      "villages_count": 262
+    },
+    {
+      "district": "Katakwi",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 20,
+      "parishes_count": 109,
+      "villages_count": 550
+    },
+    {
+      "district": "Kibuku",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 22,
+      "parishes_count": 92,
+      "villages_count": 408
+    },
+    {
+      "district": "Kumi",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 14,
+      "parishes_count": 135,
+      "villages_count": 286
+    },
+    {
+      "district": "Kween",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 18,
+      "parishes_count": 97,
+      "villages_count": 625
+    },
+    {
+      "district": "Luuka",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 8,
+      "parishes_count": 43,
+      "villages_count": 237
+    },
+    {
+      "district": "Manafwa",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 29,
+      "parishes_count": 156,
+      "villages_count": 1271
+    },
+    {
+      "district": "Mayuge",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 16,
+      "parishes_count": 84,
+      "villages_count": 493
+    },
+    {
+      "district": "Mbale",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 30,
+      "parishes_count": 150,
+      "villages_count": 1010
+    },
+    {
+      "district": "Namayingo",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 11,
+      "parishes_count": 50,
+      "villages_count": 306
+    },
+    {
+      "district": "Namisindwa",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 26,
+      "parishes_count": 154,
+      "villages_count": 1378
+    },
+    {
+      "district": "Namutumba",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 17,
+      "parishes_count": 91,
+      "villages_count": 575
+    },
+    {
+      "district": "Ngora",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 11,
+      "parishes_count": 73,
+      "villages_count": 146
+    },
+    {
+      "district": "Pallisa",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 21,
+      "parishes_count": 93,
+      "villages_count": 506
+    },
+    {
+      "district": "Serere",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 12,
+      "parishes_count": 58,
+      "villages_count": 264
+    },
+    {
+      "district": "Sironko",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 34,
+      "parishes_count": 203,
+      "villages_count": 1451
+    },
+    {
+      "district": "Soroti",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 18,
+      "parishes_count": 78,
+      "villages_count": 505
+    },
+    {
+      "district": "Tororo",
+      "region": "Eastern",
+      "lower_admin_source_available": true,
+      "counties_count": 5,
+      "sub_counties_count": 34,
+      "parishes_count": 139,
+      "villages_count": 1112
+    },
+    {
+      "district": "Abim",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 12,
+      "parishes_count": 59,
+      "villages_count": 488
+    },
+    {
+      "district": "Adjumani",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 11,
+      "parishes_count": 56,
+      "villages_count": 211
+    },
+    {
+      "district": "Agago",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 26,
+      "parishes_count": 119,
+      "villages_count": 1170
+    },
+    {
+      "district": "Alebtong",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 14,
+      "parishes_count": 69,
+      "villages_count": 733
+    },
+    {
+      "district": "Amolatar",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 16,
+      "parishes_count": 85,
+      "villages_count": 581
+    },
+    {
+      "district": "Amudat",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 10,
+      "parishes_count": 38,
+      "villages_count": 398
+    },
+    {
+      "district": "Amuru",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 13,
+      "parishes_count": 58,
+      "villages_count": 205
+    },
+    {
+      "district": "Apac",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 12,
+      "parishes_count": 56,
+      "villages_count": 417
+    },
+    {
+      "district": "Arua",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 7,
+      "sub_counties_count": 28,
+      "parishes_count": 166,
+      "villages_count": 1373
+    },
+    {
+      "district": "Dokolo",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 14,
+      "parishes_count": 71,
+      "villages_count": 486
+    },
+    {
+      "district": "Gulu",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 16,
+      "parishes_count": 77,
+      "villages_count": 267
+    },
+    {
+      "district": "Kaabong",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 24,
+      "parishes_count": 111,
+      "villages_count": 620
+    },
+    {
+      "district": "Karenga",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 7,
+      "parishes_count": 30,
+      "villages_count": 197
+    },
+    {
+      "district": "Kitgum",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 22,
+      "parishes_count": 86,
+      "villages_count": 699
+    },
+    {
+      "district": "Koboko",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 9,
+      "parishes_count": 51,
+      "villages_count": 392
+    },
+    {
+      "district": "Kole",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 12,
+      "parishes_count": 53,
+      "villages_count": 586
+    },
+    {
+      "district": "Kotido",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 19,
+      "parishes_count": 84,
+      "villages_count": 499
+    },
+    {
+      "district": "Kwania",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 11,
+      "parishes_count": 49,
+      "villages_count": 447
+    },
+    {
+      "district": "Lamwo",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 17,
+      "parishes_count": 79,
+      "villages_count": 514
+    },
+    {
+      "district": "Lira",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 18,
+      "parishes_count": 108,
+      "villages_count": 785
+    },
+    {
+      "district": "Madi-Okollo",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 9,
+      "parishes_count": 41,
+      "villages_count": 280
+    },
+    {
+      "district": "Maracha",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 17,
+      "parishes_count": 93,
+      "villages_count": 722
+    },
+    {
+      "district": "Moroto",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 8,
+      "parishes_count": 39,
+      "villages_count": 233
+    },
+    {
+      "district": "Moyo",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 8,
+      "parishes_count": 39,
+      "villages_count": 212
+    },
+    {
+      "district": "Nabilatuk",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 5,
+      "parishes_count": 21,
+      "villages_count": 79
+    },
+    {
+      "district": "Nakapiripirit",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 8,
+      "parishes_count": 35,
+      "villages_count": 206
+    },
+    {
+      "district": "Napak",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 14,
+      "parishes_count": 57,
+      "villages_count": 348
+    },
+    {
+      "district": "Nebbi",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 16,
+      "parishes_count": 69,
+      "villages_count": 636
+    },
+    {
+      "district": "Nwoya",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 11,
+      "parishes_count": 44,
+      "villages_count": 125
+    },
+    {
+      "district": "Obongi",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 6,
+      "parishes_count": 28,
+      "villages_count": 151
+    },
+    {
+      "district": "Omoro",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 15,
+      "parishes_count": 72,
+      "villages_count": 491
+    },
+    {
+      "district": "Otuke",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 9,
+      "parishes_count": 43,
+      "villages_count": 503
+    },
+    {
+      "district": "Oyam",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 16,
+      "parishes_count": 74,
+      "villages_count": 1095
+    },
+    {
+      "district": "Pader",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 21,
+      "parishes_count": 89,
+      "villages_count": 866
+    },
+    {
+      "district": "Pakwach",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 11,
+      "parishes_count": 50,
+      "villages_count": 585
+    },
+    {
+      "district": "Terego",
+      "region": "Northern",
+      "lower_admin_source_available": false,
+      "counties_count": 0,
+      "sub_counties_count": 0,
+      "parishes_count": 0,
+      "villages_count": 0
+    },
+    {
+      "district": "Yumbe",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 23,
+      "parishes_count": 198,
+      "villages_count": 1221
+    },
+    {
+      "district": "Zombo",
+      "region": "Northern",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 13,
+      "parishes_count": 62,
+      "villages_count": 749
+    },
+    {
+      "district": "Buhweju",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 14,
+      "parishes_count": 44,
+      "villages_count": 239
+    },
+    {
+      "district": "Buliisa",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 9,
+      "parishes_count": 37,
+      "villages_count": 128
+    },
+    {
+      "district": "Bundibugyo",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 26,
+      "parishes_count": 126,
+      "villages_count": 819
+    },
+    {
+      "district": "Bunyangabu",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 12,
+      "parishes_count": 43,
+      "villages_count": 327
+    },
+    {
+      "district": "Bushenyi",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 17,
+      "parishes_count": 76,
+      "villages_count": 600
+    },
+    {
+      "district": "Hoima",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 17,
+      "parishes_count": 70,
+      "villages_count": 464
+    },
+    {
+      "district": "Ibanda",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 15,
+      "parishes_count": 60,
+      "villages_count": 605
+    },
+    {
+      "district": "Isingiro",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 29,
+      "parishes_count": 133,
+      "villages_count": 918
+    },
+    {
+      "district": "Kabale",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 15,
+      "parishes_count": 83,
+      "villages_count": 798
+    },
+    {
+      "district": "Kabarole",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 21,
+      "parishes_count": 77,
+      "villages_count": 563
+    },
+    {
+      "district": "Kagadi",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 31,
+      "parishes_count": 142,
+      "villages_count": 930
+    },
+    {
+      "district": "Kakumiro",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 22,
+      "parishes_count": 101,
+      "villages_count": 589
+    },
+    {
+      "district": "Kamwenge",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 19,
+      "parishes_count": 86,
+      "villages_count": 613
+    },
+    {
+      "district": "Kanungu",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 18,
+      "parishes_count": 76,
+      "villages_count": 511
+    },
+    {
+      "district": "Kasese",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 5,
+      "sub_counties_count": 39,
+      "parishes_count": 196,
+      "villages_count": 833
+    },
+    {
+      "district": "Kazo",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 10,
+      "parishes_count": 51,
+      "villages_count": 346
+    },
+    {
+      "district": "Kibaale",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 13,
+      "parishes_count": 53,
+      "villages_count": 310
+    },
+    {
+      "district": "Kikuube",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 6,
+      "parishes_count": 25,
+      "villages_count": 321
+    },
+    {
+      "district": "Kiruhura",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 24,
+      "parishes_count": 108,
+      "villages_count": 614
+    },
+    {
+      "district": "Kiryandongo",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 13,
+      "parishes_count": 43,
+      "villages_count": 330
+    },
+    {
+      "district": "Kisoro",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 19,
+      "parishes_count": 50,
+      "villages_count": 397
+    },
+    {
+      "district": "Kitagwenda",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 7,
+      "parishes_count": 35,
+      "villages_count": 256
+    },
+    {
+      "district": "Kyegegwa",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 18,
+      "parishes_count": 77,
+      "villages_count": 667
+    },
+    {
+      "district": "Kyenjojo",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 28,
+      "parishes_count": 170,
+      "villages_count": 909
+    },
+    {
+      "district": "Masindi",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 18,
+      "parishes_count": 59,
+      "villages_count": 408
+    },
+    {
+      "district": "Mbarara",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 22,
+      "parishes_count": 92,
+      "villages_count": 774
+    },
+    {
+      "district": "Mitooma",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 14,
+      "parishes_count": 67,
+      "villages_count": 559
+    },
+    {
+      "district": "Ntoroko",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 10,
+      "parishes_count": 47,
+      "villages_count": 184
+    },
+    {
+      "district": "Ntungamo",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 4,
+      "sub_counties_count": 33,
+      "parishes_count": 131,
+      "villages_count": 1035
+    },
+    {
+      "district": "Rubanda",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 9,
+      "parishes_count": 49,
+      "villages_count": 460
+    },
+    {
+      "district": "Rubirizi",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 2,
+      "sub_counties_count": 11,
+      "parishes_count": 53,
+      "villages_count": 293
+    },
+    {
+      "district": "Rukiga",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 6,
+      "parishes_count": 30,
+      "villages_count": 293
+    },
+    {
+      "district": "Rukungiri",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 16,
+      "parishes_count": 87,
+      "villages_count": 832
+    },
+    {
+      "district": "Rwampara",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 1,
+      "sub_counties_count": 7,
+      "parishes_count": 27,
+      "villages_count": 237
+    },
+    {
+      "district": "Sheema",
+      "region": "Western",
+      "lower_admin_source_available": true,
+      "counties_count": 3,
+      "sub_counties_count": 16,
+      "parishes_count": 70,
+      "villages_count": 612
+    }
+  ]
+}

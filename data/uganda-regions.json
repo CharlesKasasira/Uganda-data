@@ -1,0 +1,67 @@
+{
+  "country": "Uganda",
+  "dataset": "regions",
+  "region_count": 4,
+  "district_level_units_count": 136,
+  "note": "Population, area, and density values are derived from the curated district-level dataset in this project.",
+  "sources": [
+    {
+      "title": "Districts of Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Districts_of_Uganda"
+    },
+    {
+      "title": "Central Region, Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Central_Region,_Uganda"
+    },
+    {
+      "title": "Eastern Region, Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Region,_Uganda"
+    },
+    {
+      "title": "Northern Region, Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northern_Region,_Uganda"
+    },
+    {
+      "title": "Western Region, Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Western_Region,_Uganda"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Central",
+      "regional_capital": "Kampala",
+      "district_level_units": 26,
+      "population_2014": 9529238,
+      "population_est_2023": 12762200,
+      "area_km2_from_project_districts": 39743.4,
+      "density_est_2023_per_km2": 321.1
+    },
+    {
+      "name": "Eastern",
+      "regional_capital": "Mbale",
+      "district_level_units": 37,
+      "population_2014": 9042420,
+      "population_est_2023": 11830700,
+      "area_km2_from_project_districts": 31700.4,
+      "density_est_2023_per_km2": 373.2
+    },
+    {
+      "name": "Northern",
+      "regional_capital": "Gulu",
+      "district_level_units": 38,
+      "population_2014": 7188132,
+      "population_est_2023": 9411700,
+      "area_km2_from_project_districts": 85607.7,
+      "density_est_2023_per_km2": 109.9
+    },
+    {
+      "name": "Western",
+      "regional_capital": "Mbarara",
+      "district_level_units": 35,
+      "population_2014": 8874860,
+      "population_est_2023": 11503400,
+      "area_km2_from_project_districts": 51237.3,
+      "density_est_2023_per_km2": 224.5
+    }
+  ]
+}

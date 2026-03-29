@@ -1,0 +1,2139 @@
+{
+  "country": "Uganda",
+  "dataset": "counties",
+  "source_snapshot_note": "Derived from a public Uganda geo-data source scraped from passports.go.ug; the source district snapshot does not include Terego.",
+  "count": 303,
+  "sources": [
+    {
+      "title": "kusaasira/uganda-geo-data counties.json",
+      "url": "https://raw.githubusercontent.com/kusaasira/uganda-geo-data/main/src/Uganda/Data/counties.json"
+    },
+    {
+      "title": "Districts of Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Districts_of_Uganda"
+    }
+  ],
+  "counties": [
+    {
+      "id": 242,
+      "name": "Labwor County",
+      "district_id": 98,
+      "district_name": "Abim",
+      "region": "Northern"
+    },
+    {
+      "id": 166,
+      "name": "Adjumani East County",
+      "district_id": 68,
+      "district_name": "Adjumani",
+      "region": "Northern"
+    },
+    {
+      "id": 165,
+      "name": "Adjumani West County",
+      "district_id": 68,
+      "district_name": "Adjumani",
+      "region": "Northern"
+    },
+    {
+      "id": 53,
+      "name": "Agago County",
+      "district_id": 23,
+      "district_name": "Agago",
+      "region": "Northern"
+    },
+    {
+      "id": 54,
+      "name": "Agago North County",
+      "district_id": 23,
+      "district_name": "Agago",
+      "region": "Northern"
+    },
+    {
+      "id": 274,
+      "name": "Ajuri County",
+      "district_id": 116,
+      "district_name": "Alebtong",
+      "region": "Northern"
+    },
+    {
+      "id": 273,
+      "name": "Moroto County",
+      "district_id": 116,
+      "district_name": "Alebtong",
+      "region": "Northern"
+    },
+    {
+      "id": 212,
+      "name": "Kioga County",
+      "district_id": 85,
+      "district_name": "Amolatar",
+      "region": "Northern"
+    },
+    {
+      "id": 261,
+      "name": "Upe County",
+      "district_id": 109,
+      "district_name": "Amudat",
+      "region": "Northern"
+    },
+    {
+      "id": 213,
+      "name": "Amuria County",
+      "district_id": 86,
+      "district_name": "Amuria",
+      "region": "Eastern"
+    },
+    {
+      "id": 214,
+      "name": "Orungo County",
+      "district_id": 86,
+      "district_name": "Amuria",
+      "region": "Eastern"
+    },
+    {
+      "id": 244,
+      "name": "Kilak North County",
+      "district_id": 99,
+      "district_name": "Amuru",
+      "region": "Northern"
+    },
+    {
+      "id": 243,
+      "name": "Kilak South County",
+      "district_id": 99,
+      "district_name": "Amuru",
+      "region": "Northern"
+    },
+    {
+      "id": 2,
+      "name": "Apac Municipality",
+      "district_id": 1,
+      "district_name": "Apac",
+      "region": "Northern"
+    },
+    {
+      "id": 1,
+      "name": "Maruzi County",
+      "district_id": 1,
+      "district_name": "Apac",
+      "region": "Northern"
+    },
+    {
+      "id": 7,
+      "name": "Arua Municipality",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 3,
+      "name": "Ayivu County",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 8,
+      "name": "Lower Madi County",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 9,
+      "name": "Terego East County",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 5,
+      "name": "Terego West County",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 4,
+      "name": "Upper Madi County",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 6,
+      "name": "Vurra County",
+      "district_id": 2,
+      "district_name": "Arua",
+      "region": "Northern"
+    },
+    {
+      "id": 245,
+      "name": "Budaka County",
+      "district_id": 100,
+      "district_name": "Budaka",
+      "region": "Eastern"
+    },
+    {
+      "id": 246,
+      "name": "Iki-Iki County",
+      "district_id": 100,
+      "district_name": "Budaka",
+      "region": "Eastern"
+    },
+    {
+      "id": 257,
+      "name": "Lutseshe County",
+      "district_id": 106,
+      "district_name": "Bududa",
+      "region": "Eastern"
+    },
+    {
+      "id": 256,
+      "name": "Manjiya County",
+      "district_id": 106,
+      "district_name": "Bududa",
+      "region": "Eastern"
+    },
+    {
+      "id": 169,
+      "name": "Bugiri Municipality",
+      "district_id": 69,
+      "district_name": "Bugiri",
+      "region": "Eastern"
+    },
+    {
+      "id": 167,
+      "name": "Bukooli County Central",
+      "district_id": 69,
+      "district_name": "Bugiri",
+      "region": "Eastern"
+    },
+    {
+      "id": 168,
+      "name": "Bukooli County North",
+      "district_id": 69,
+      "district_name": "Bugiri",
+      "region": "Eastern"
+    },
+    {
+      "id": 80,
+      "name": "Bugweri County",
+      "district_id": 36,
+      "district_name": "Bugweri",
+      "region": "Eastern"
+    },
+    {
+      "id": 49,
+      "name": "Buhweju County",
+      "district_id": 20,
+      "district_name": "Buhweju",
+      "region": "Western"
+    },
+    {
+      "id": 264,
+      "name": "Buikwe County South",
+      "district_id": 110,
+      "district_name": "Buikwe",
+      "region": "Central"
+    },
+    {
+      "id": 263,
+      "name": "Lugazi Municipality",
+      "district_id": 110,
+      "district_name": "Buikwe",
+      "region": "Central"
+    },
+    {
+      "id": 262,
+      "name": "Njeru Municipality",
+      "district_id": 110,
+      "district_name": "Buikwe",
+      "region": "Central"
+    },
+    {
+      "id": 258,
+      "name": "Bukedea County",
+      "district_id": 107,
+      "district_name": "Bukedea",
+      "region": "Eastern"
+    },
+    {
+      "id": 259,
+      "name": "Kachumbala County",
+      "district_id": 107,
+      "district_name": "Bukedea",
+      "region": "Eastern"
+    },
+    {
+      "id": 291,
+      "name": "Bukomansimbi North County",
+      "district_id": 126,
+      "district_name": "Bukomansimbi",
+      "region": "Central"
+    },
+    {
+      "id": 292,
+      "name": "Bukomansimbi South County",
+      "district_id": 126,
+      "district_name": "Bukomansimbi",
+      "region": "Central"
+    },
+    {
+      "id": 215,
+      "name": "Kongasis County",
+      "district_id": 87,
+      "district_name": "Bukwo",
+      "region": "Eastern"
+    },
+    {
+      "id": 275,
+      "name": "Bulambuli County",
+      "district_id": 117,
+      "district_name": "Bulambuli",
+      "region": "Eastern"
+    },
+    {
+      "id": 276,
+      "name": "Elgon County",
+      "district_id": 117,
+      "district_name": "Bulambuli",
+      "region": "Eastern"
+    },
+    {
+      "id": 247,
+      "name": "Buliisa County",
+      "district_id": 101,
+      "district_name": "Buliisa",
+      "region": "Western"
+    },
+    {
+      "id": 11,
+      "name": "Bughendera County",
+      "district_id": 3,
+      "district_name": "Bundibugyo",
+      "region": "Western"
+    },
+    {
+      "id": 10,
+      "name": "Bwamba County",
+      "district_id": 3,
+      "district_name": "Bundibugyo",
+      "region": "Western"
+    },
+    {
+      "id": 65,
+      "name": "Bunyangabu County",
+      "district_id": 29,
+      "district_name": "Bunyangabu",
+      "region": "Western"
+    },
+    {
+      "id": 14,
+      "name": "Bushenyi -Ishaka Municipality",
+      "district_id": 4,
+      "district_name": "Bushenyi",
+      "region": "Western"
+    },
+    {
+      "id": 12,
+      "name": "Igara County East",
+      "district_id": 4,
+      "district_name": "Bushenyi",
+      "region": "Western"
+    },
+    {
+      "id": 13,
+      "name": "Igara County West",
+      "district_id": 4,
+      "district_name": "Bushenyi",
+      "region": "Western"
+    },
+    {
+      "id": 172,
+      "name": "Busia Municipality",
+      "district_id": 70,
+      "district_name": "Busia",
+      "region": "Eastern"
+    },
+    {
+      "id": 170,
+      "name": "Samia Bugwe County North",
+      "district_id": 70,
+      "district_name": "Busia",
+      "region": "Eastern"
+    },
+    {
+      "id": 171,
+      "name": "Samia Bugwe County South",
+      "district_id": 70,
+      "district_name": "Busia",
+      "region": "Eastern"
+    },
+    {
+      "id": 216,
+      "name": "Bunyole East County",
+      "district_id": 88,
+      "district_name": "Butaleja",
+      "region": "Eastern"
+    },
+    {
+      "id": 217,
+      "name": "Bunyole West County",
+      "district_id": 88,
+      "district_name": "Butaleja",
+      "region": "Eastern"
+    },
+    {
+      "id": 293,
+      "name": "Butambala County",
+      "district_id": 127,
+      "district_name": "Butambala",
+      "region": "Central"
+    },
+    {
+      "id": 66,
+      "name": "Butebo County",
+      "district_id": 30,
+      "district_name": "Butebo",
+      "region": "Eastern"
+    },
+    {
+      "id": 277,
+      "name": "Buvuma Islands County",
+      "district_id": 118,
+      "district_name": "Buvuma",
+      "region": "Central"
+    },
+    {
+      "id": 266,
+      "name": "Budiope East County",
+      "district_id": 111,
+      "district_name": "Buyende",
+      "region": "Eastern"
+    },
+    {
+      "id": 265,
+      "name": "Budiope West County",
+      "district_id": 111,
+      "district_name": "Buyende",
+      "region": "Eastern"
+    },
+    {
+      "id": 248,
+      "name": "Dokolo North County",
+      "district_id": 102,
+      "district_name": "Dokolo",
+      "region": "Northern"
+    },
+    {
+      "id": 249,
+      "name": "Dokolo South County",
+      "district_id": 102,
+      "district_name": "Dokolo",
+      "region": "Northern"
+    },
+    {
+      "id": 278,
+      "name": "Gomba East County",
+      "district_id": 119,
+      "district_name": "Gomba",
+      "region": "Central"
+    },
+    {
+      "id": 279,
+      "name": "Gomba West County",
+      "district_id": 119,
+      "district_name": "Gomba",
+      "region": "Central"
+    },
+    {
+      "id": 15,
+      "name": "Aswa County",
+      "district_id": 5,
+      "district_name": "Gulu",
+      "region": "Northern"
+    },
+    {
+      "id": 16,
+      "name": "Gulu Municipality",
+      "district_id": 5,
+      "district_name": "Gulu",
+      "region": "Northern"
+    },
+    {
+      "id": 17,
+      "name": "Bugahya County",
+      "district_id": 6,
+      "district_name": "Hoima",
+      "region": "Western"
+    },
+    {
+      "id": 18,
+      "name": "Hoima Municipality",
+      "district_id": 6,
+      "district_name": "Hoima",
+      "region": "Western"
+    },
+    {
+      "id": 19,
+      "name": "Kigorobya County",
+      "district_id": 6,
+      "district_name": "Hoima",
+      "region": "Western"
+    },
+    {
+      "id": 218,
+      "name": "Ibanda County North",
+      "district_id": 89,
+      "district_name": "Ibanda",
+      "region": "Western"
+    },
+    {
+      "id": 219,
+      "name": "Ibanda County South",
+      "district_id": 89,
+      "district_name": "Ibanda",
+      "region": "Western"
+    },
+    {
+      "id": 220,
+      "name": "Ibanda Municipality",
+      "district_id": 89,
+      "district_name": "Ibanda",
+      "region": "Western"
+    },
+    {
+      "id": 22,
+      "name": "Iganga Municipality",
+      "district_id": 7,
+      "district_name": "Iganga",
+      "region": "Eastern"
+    },
+    {
+      "id": 20,
+      "name": "Kigulu County North",
+      "district_id": 7,
+      "district_name": "Iganga",
+      "region": "Eastern"
+    },
+    {
+      "id": 21,
+      "name": "Kigulu County South",
+      "district_id": 7,
+      "district_name": "Iganga",
+      "region": "Eastern"
+    },
+    {
+      "id": 221,
+      "name": "Bukanga County",
+      "district_id": 90,
+      "district_name": "Isingiro",
+      "region": "Western"
+    },
+    {
+      "id": 222,
+      "name": "Isingiro County North",
+      "district_id": 90,
+      "district_name": "Isingiro",
+      "region": "Western"
+    },
+    {
+      "id": 223,
+      "name": "Isingiro County South",
+      "district_id": 90,
+      "district_name": "Isingiro",
+      "region": "Western"
+    },
+    {
+      "id": 23,
+      "name": "Butembe County",
+      "district_id": 8,
+      "district_name": "Jinja",
+      "region": "Eastern"
+    },
+    {
+      "id": 25,
+      "name": "Jinja Municipality East",
+      "district_id": 8,
+      "district_name": "Jinja",
+      "region": "Eastern"
+    },
+    {
+      "id": 26,
+      "name": "Jinja Municipality West",
+      "district_id": 8,
+      "district_name": "Jinja",
+      "region": "Eastern"
+    },
+    {
+      "id": 24,
+      "name": "Kagoma County",
+      "district_id": 8,
+      "district_name": "Jinja",
+      "region": "Eastern"
+    },
+    {
+      "id": 224,
+      "name": "Dodoth East County",
+      "district_id": 91,
+      "district_name": "Kaabong",
+      "region": "Northern"
+    },
+    {
+      "id": 225,
+      "name": "Dodoth West County",
+      "district_id": 91,
+      "district_name": "Kaabong",
+      "region": "Northern"
+    },
+    {
+      "id": 226,
+      "name": "Ik County",
+      "district_id": 91,
+      "district_name": "Kaabong",
+      "region": "Northern"
+    },
+    {
+      "id": 29,
+      "name": "Kabale Municipality",
+      "district_id": 9,
+      "district_name": "Kabale",
+      "region": "Western"
+    },
+    {
+      "id": 27,
+      "name": "Ndorwa County East",
+      "district_id": 9,
+      "district_name": "Kabale",
+      "region": "Western"
+    },
+    {
+      "id": 28,
+      "name": "Ndorwa County West",
+      "district_id": 9,
+      "district_name": "Kabale",
+      "region": "Western"
+    },
+    {
+      "id": 30,
+      "name": "Burahya County",
+      "district_id": 10,
+      "district_name": "Kabarole",
+      "region": "Western"
+    },
+    {
+      "id": 31,
+      "name": "Fort Portal Municipality",
+      "district_id": 10,
+      "district_name": "Kabarole",
+      "region": "Western"
+    },
+    {
+      "id": 207,
+      "name": "Kaberamaido County",
+      "district_id": 82,
+      "district_name": "Kaberamaido",
+      "region": "Eastern"
+    },
+    {
+      "id": 208,
+      "name": "Kalaki County",
+      "district_id": 82,
+      "district_name": "Kaberamaido",
+      "region": "Eastern"
+    },
+    {
+      "id": 57,
+      "name": "Buyaga East County",
+      "district_id": 25,
+      "district_name": "Kagadi",
+      "region": "Western"
+    },
+    {
+      "id": 58,
+      "name": "Buyaga West County",
+      "district_id": 25,
+      "district_name": "Kagadi",
+      "region": "Western"
+    },
+    {
+      "id": 60,
+      "name": "Bugangaizi East County",
+      "district_id": 26,
+      "district_name": "Kakumiro",
+      "region": "Western"
+    },
+    {
+      "id": 59,
+      "name": "Bugangaizi West County",
+      "district_id": 26,
+      "district_name": "Kakumiro",
+      "region": "Western"
+    },
+    {
+      "id": 306,
+      "name": "Kalaki County",
+      "district_id": 129,
+      "district_name": "Kalaki",
+      "region": "Eastern"
+    },
+    {
+      "id": 50,
+      "name": "Bujumba County",
+      "district_id": 21,
+      "district_name": "Kalangala",
+      "region": "Central"
+    },
+    {
+      "id": 51,
+      "name": "Kyamuswa County",
+      "district_id": 21,
+      "district_name": "Kalangala",
+      "region": "Central"
+    },
+    {
+      "id": 227,
+      "name": "Bulamogi County",
+      "district_id": 92,
+      "district_name": "Kaliro",
+      "region": "Eastern"
+    },
+    {
+      "id": 228,
+      "name": "Bulamogi North West County",
+      "district_id": 92,
+      "district_name": "Kaliro",
+      "region": "Eastern"
+    },
+    {
+      "id": 32,
+      "name": "Kalungu East County",
+      "district_id": 11,
+      "district_name": "Kalungu",
+      "region": "Central"
+    },
+    {
+      "id": 33,
+      "name": "Kalungu West County",
+      "district_id": 11,
+      "district_name": "Kalungu",
+      "region": "Central"
+    },
+    {
+      "id": 69,
+      "name": "Kampala Central Division",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 70,
+      "name": "Kawempe Division North",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 71,
+      "name": "Kawempe Division South",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 72,
+      "name": "Makindye Division East",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 73,
+      "name": "Makindye Division West",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 76,
+      "name": "Nakawa Division",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 74,
+      "name": "Rubaga Division North",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 75,
+      "name": "Rubaga Division South",
+      "district_id": 32,
+      "district_name": "Kampala",
+      "region": "Central"
+    },
+    {
+      "id": 87,
+      "name": "Bugabula County North",
+      "district_id": 42,
+      "district_name": "Kamuli",
+      "region": "Eastern"
+    },
+    {
+      "id": 88,
+      "name": "Bugabula County South",
+      "district_id": 42,
+      "district_name": "Kamuli",
+      "region": "Eastern"
+    },
+    {
+      "id": 89,
+      "name": "Buzaaya County",
+      "district_id": 42,
+      "district_name": "Kamuli",
+      "region": "Eastern"
+    },
+    {
+      "id": 90,
+      "name": "Kamuli Municipality",
+      "district_id": 42,
+      "district_name": "Kamuli",
+      "region": "Eastern"
+    },
+    {
+      "id": 180,
+      "name": "Kibale County",
+      "district_id": 74,
+      "district_name": "Kamwenge",
+      "region": "Western"
+    },
+    {
+      "id": 182,
+      "name": "Kibale East County",
+      "district_id": 74,
+      "district_name": "Kamwenge",
+      "region": "Western"
+    },
+    {
+      "id": 181,
+      "name": "Kitagwenda County",
+      "district_id": 74,
+      "district_name": "Kamwenge",
+      "region": "Western"
+    },
+    {
+      "id": 209,
+      "name": "Kinkizi County East",
+      "district_id": 83,
+      "district_name": "Kanungu",
+      "region": "Western"
+    },
+    {
+      "id": 210,
+      "name": "Kinkizi County West",
+      "district_id": 83,
+      "district_name": "Kanungu",
+      "region": "Western"
+    },
+    {
+      "id": 92,
+      "name": "Kapchorwa Municipality",
+      "district_id": 43,
+      "district_name": "Kapchorwa",
+      "region": "Eastern"
+    },
+    {
+      "id": 91,
+      "name": "Tingey County",
+      "district_id": 43,
+      "district_name": "Kapchorwa",
+      "region": "Eastern"
+    },
+    {
+      "id": 81,
+      "name": "Kapelebyong County",
+      "district_id": 37,
+      "district_name": "Kapelebyong",
+      "region": "Eastern"
+    },
+    {
+      "id": 305,
+      "name": "Dodoth West County",
+      "district_id": 130,
+      "district_name": "Karenga",
+      "region": "Northern"
+    },
+    {
+      "id": 295,
+      "name": "Bukuya County",
+      "district_id": 38,
+      "district_name": "Kassanda",
+      "region": "Central"
+    },
+    {
+      "id": 82,
+      "name": "Kassanda County North",
+      "district_id": 38,
+      "district_name": "Kassanda",
+      "region": "Central"
+    },
+    {
+      "id": 83,
+      "name": "Kassanda County South",
+      "district_id": 38,
+      "district_name": "Kassanda",
+      "region": "Central"
+    },
+    {
+      "id": 94,
+      "name": "Bukonjo County West",
+      "district_id": 44,
+      "district_name": "Kasese",
+      "region": "Western"
+    },
+    {
+      "id": 93,
+      "name": "Bukonzo County  East",
+      "district_id": 44,
+      "district_name": "Kasese",
+      "region": "Western"
+    },
+    {
+      "id": 95,
+      "name": "Busongora County North",
+      "district_id": 44,
+      "district_name": "Kasese",
+      "region": "Western"
+    },
+    {
+      "id": 96,
+      "name": "Busongora County South",
+      "district_id": 44,
+      "district_name": "Kasese",
+      "region": "Western"
+    },
+    {
+      "id": 97,
+      "name": "Kasese Municipality",
+      "district_id": 44,
+      "district_name": "Kasese",
+      "region": "Western"
+    },
+    {
+      "id": 174,
+      "name": "Toroma County",
+      "district_id": 71,
+      "district_name": "Katakwi",
+      "region": "Eastern"
+    },
+    {
+      "id": 173,
+      "name": "Usuk County",
+      "district_id": 71,
+      "district_name": "Katakwi",
+      "region": "Eastern"
+    },
+    {
+      "id": 183,
+      "name": "Bbale County",
+      "district_id": 75,
+      "district_name": "Kayunga",
+      "region": "Central"
+    },
+    {
+      "id": 184,
+      "name": "Ntenjeru County North",
+      "district_id": 75,
+      "district_name": "Kayunga",
+      "region": "Central"
+    },
+    {
+      "id": 185,
+      "name": "Ntenjeru County South",
+      "district_id": 75,
+      "district_name": "Kayunga",
+      "region": "Central"
+    },
+    {
+      "id": 307,
+      "name": "Kazo County",
+      "district_id": 132,
+      "district_name": "Kazo",
+      "region": "Western"
+    },
+    {
+      "id": 98,
+      "name": "Buyanja County",
+      "district_id": 45,
+      "district_name": "Kibaale",
+      "region": "Western"
+    },
+    {
+      "id": 99,
+      "name": "Kiboga  East County",
+      "district_id": 46,
+      "district_name": "Kiboga",
+      "region": "Central"
+    },
+    {
+      "id": 38,
+      "name": "Kabweri County",
+      "district_id": 13,
+      "district_name": "Kibuku",
+      "region": "Eastern"
+    },
+    {
+      "id": 37,
+      "name": "Kibuku County",
+      "district_id": 13,
+      "district_name": "Kibuku",
+      "region": "Eastern"
+    },
+    {
+      "id": 84,
+      "name": "Buhaguzi County",
+      "district_id": 39,
+      "district_name": "Kikuube",
+      "region": "Western"
+    },
+    {
+      "id": 231,
+      "name": "Kashongi County",
+      "district_id": 93,
+      "district_name": "Kiruhura",
+      "region": "Western"
+    },
+    {
+      "id": 229,
+      "name": "Kazo County",
+      "district_id": 93,
+      "district_name": "Kiruhura",
+      "region": "Western"
+    },
+    {
+      "id": 230,
+      "name": "Nyabushozi County",
+      "district_id": 93,
+      "district_name": "Kiruhura",
+      "region": "Western"
+    },
+    {
+      "id": 281,
+      "name": "Kibanda North County",
+      "district_id": 120,
+      "district_name": "Kiryandongo",
+      "region": "Western"
+    },
+    {
+      "id": 280,
+      "name": "Kibanda South County",
+      "district_id": 120,
+      "district_name": "Kiryandongo",
+      "region": "Western"
+    },
+    {
+      "id": 100,
+      "name": "Bufumbira County East",
+      "district_id": 47,
+      "district_name": "Kisoro",
+      "region": "Western"
+    },
+    {
+      "id": 101,
+      "name": "Bufumbira County North",
+      "district_id": 47,
+      "district_name": "Kisoro",
+      "region": "Western"
+    },
+    {
+      "id": 102,
+      "name": "Bufumbira County South",
+      "district_id": 47,
+      "district_name": "Kisoro",
+      "region": "Western"
+    },
+    {
+      "id": 103,
+      "name": "Kisoro Municipality",
+      "district_id": 47,
+      "district_name": "Kisoro",
+      "region": "Western"
+    },
+    {
+      "id": 308,
+      "name": "Kitagwenda County",
+      "district_id": 133,
+      "district_name": "Kitagwenda",
+      "region": "Western"
+    },
+    {
+      "id": 105,
+      "name": "Chua East County",
+      "district_id": 48,
+      "district_name": "Kitgum",
+      "region": "Northern"
+    },
+    {
+      "id": 104,
+      "name": "Chua West County",
+      "district_id": 48,
+      "district_name": "Kitgum",
+      "region": "Northern"
+    },
+    {
+      "id": 106,
+      "name": "Kitgum Municipality",
+      "district_id": 48,
+      "district_name": "Kitgum",
+      "region": "Northern"
+    },
+    {
+      "id": 232,
+      "name": "Koboko County",
+      "district_id": 94,
+      "district_name": "Koboko",
+      "region": "Northern"
+    },
+    {
+      "id": 234,
+      "name": "Koboko Municipality",
+      "district_id": 94,
+      "district_name": "Koboko",
+      "region": "Northern"
+    },
+    {
+      "id": 233,
+      "name": "Koboko North County",
+      "district_id": 94,
+      "district_name": "Koboko",
+      "region": "Northern"
+    },
+    {
+      "id": 40,
+      "name": "Kole North County",
+      "district_id": 14,
+      "district_name": "Kole",
+      "region": "Northern"
+    },
+    {
+      "id": 39,
+      "name": "Kole South County",
+      "district_id": 14,
+      "district_name": "Kole",
+      "region": "Northern"
+    },
+    {
+      "id": 107,
+      "name": "Jie County",
+      "district_id": 49,
+      "district_name": "Kotido",
+      "region": "Northern"
+    },
+    {
+      "id": 108,
+      "name": "Kotido Municipality",
+      "district_id": 49,
+      "district_name": "Kotido",
+      "region": "Northern"
+    },
+    {
+      "id": 110,
+      "name": "Kanyum County",
+      "district_id": 50,
+      "district_name": "Kumi",
+      "region": "Eastern"
+    },
+    {
+      "id": 109,
+      "name": "Kumi County",
+      "district_id": 50,
+      "district_name": "Kumi",
+      "region": "Eastern"
+    },
+    {
+      "id": 111,
+      "name": "Kumi Municipality",
+      "district_id": 50,
+      "district_name": "Kumi",
+      "region": "Eastern"
+    },
+    {
+      "id": 85,
+      "name": "Kwania County",
+      "district_id": 40,
+      "district_name": "Kwania",
+      "region": "Northern"
+    },
+    {
+      "id": 41,
+      "name": "Kween County",
+      "district_id": 15,
+      "district_name": "Kween",
+      "region": "Eastern"
+    },
+    {
+      "id": 283,
+      "name": "Butemba County",
+      "district_id": 121,
+      "district_name": "Kyankwanzi",
+      "region": "Central"
+    },
+    {
+      "id": 282,
+      "name": "Ntwetwe County",
+      "district_id": 121,
+      "district_name": "Kyankwanzi",
+      "region": "Central"
+    },
+    {
+      "id": 267,
+      "name": "Kyaka North County",
+      "district_id": 112,
+      "district_name": "Kyegegwa",
+      "region": "Western"
+    },
+    {
+      "id": 268,
+      "name": "Kyaka South County",
+      "district_id": 112,
+      "district_name": "Kyegegwa",
+      "region": "Western"
+    },
+    {
+      "id": 188,
+      "name": "Mwenge Central County",
+      "district_id": 76,
+      "district_name": "Kyenjojo",
+      "region": "Western"
+    },
+    {
+      "id": 186,
+      "name": "Mwenge County North",
+      "district_id": 76,
+      "district_name": "Kyenjojo",
+      "region": "Western"
+    },
+    {
+      "id": 187,
+      "name": "Mwenge County South",
+      "district_id": 76,
+      "district_name": "Kyenjojo",
+      "region": "Western"
+    },
+    {
+      "id": 67,
+      "name": "Kakuuto County",
+      "district_id": 31,
+      "district_name": "Kyotera",
+      "region": "Central"
+    },
+    {
+      "id": 68,
+      "name": "Kyotera County",
+      "district_id": 31,
+      "district_name": "Kyotera",
+      "region": "Central"
+    },
+    {
+      "id": 269,
+      "name": "Lamwo County",
+      "district_id": 113,
+      "district_name": "Lamwo",
+      "region": "Northern"
+    },
+    {
+      "id": 112,
+      "name": "Erute County North",
+      "district_id": 51,
+      "district_name": "Lira",
+      "region": "Northern"
+    },
+    {
+      "id": 113,
+      "name": "Erute County South",
+      "district_id": 51,
+      "district_name": "Lira",
+      "region": "Northern"
+    },
+    {
+      "id": 114,
+      "name": "Lira Municipality",
+      "district_id": 51,
+      "district_name": "Lira",
+      "region": "Northern"
+    },
+    {
+      "id": 284,
+      "name": "Luuka North County",
+      "district_id": 122,
+      "district_name": "Luuka",
+      "region": "Eastern"
+    },
+    {
+      "id": 285,
+      "name": "Luuka South County",
+      "district_id": 122,
+      "district_name": "Luuka",
+      "region": "Eastern"
+    },
+    {
+      "id": 117,
+      "name": "Bamunanika County",
+      "district_id": 52,
+      "district_name": "Luweero",
+      "region": "Central"
+    },
+    {
+      "id": 115,
+      "name": "Katikamu County North",
+      "district_id": 52,
+      "district_name": "Luweero",
+      "region": "Central"
+    },
+    {
+      "id": 116,
+      "name": "Katikamu County South",
+      "district_id": 52,
+      "district_name": "Luweero",
+      "region": "Central"
+    },
+    {
+      "id": 42,
+      "name": "Bukoto County Mid-West",
+      "district_id": 16,
+      "district_name": "Lwengo",
+      "region": "Central"
+    },
+    {
+      "id": 43,
+      "name": "Bukoto County West",
+      "district_id": 16,
+      "district_name": "Lwengo",
+      "region": "Central"
+    },
+    {
+      "id": 44,
+      "name": "Bukoto Countysouth",
+      "district_id": 16,
+      "district_name": "Lwengo",
+      "region": "Central"
+    },
+    {
+      "id": 260,
+      "name": "Kabula County",
+      "district_id": 108,
+      "district_name": "Lyantonde",
+      "region": "Central"
+    },
+    {
+      "id": 309,
+      "name": "Lower Madi County",
+      "district_id": 134,
+      "district_name": "Madi-Okollo",
+      "region": "Northern"
+    },
+    {
+      "id": 311,
+      "name": "Upper Madi County",
+      "district_id": 134,
+      "district_name": "Madi-Okollo",
+      "region": "Northern"
+    },
+    {
+      "id": 235,
+      "name": "Bubulo County West",
+      "district_id": 95,
+      "district_name": "Manafwa",
+      "region": "Eastern"
+    },
+    {
+      "id": 254,
+      "name": "Maracha County",
+      "district_id": 105,
+      "district_name": "Maracha",
+      "region": "Northern"
+    },
+    {
+      "id": 255,
+      "name": "Maracha East County",
+      "district_id": 105,
+      "district_name": "Maracha",
+      "region": "Northern"
+    },
+    {
+      "id": 119,
+      "name": "Bukoto County Central",
+      "district_id": 53,
+      "district_name": "Masaka",
+      "region": "Central"
+    },
+    {
+      "id": 118,
+      "name": "Bukoto County East",
+      "district_id": 53,
+      "district_name": "Masaka",
+      "region": "Central"
+    },
+    {
+      "id": 120,
+      "name": "Masaka Municipality",
+      "district_id": 53,
+      "district_name": "Masaka",
+      "region": "Central"
+    },
+    {
+      "id": 121,
+      "name": "Bujenje County",
+      "district_id": 54,
+      "district_name": "Masindi",
+      "region": "Western"
+    },
+    {
+      "id": 122,
+      "name": "Buruli County",
+      "district_id": 54,
+      "district_name": "Masindi",
+      "region": "Western"
+    },
+    {
+      "id": 123,
+      "name": "Masindi Municipality",
+      "district_id": 54,
+      "district_name": "Masindi",
+      "region": "Western"
+    },
+    {
+      "id": 189,
+      "name": "Bunya County East",
+      "district_id": 77,
+      "district_name": "Mayuge",
+      "region": "Eastern"
+    },
+    {
+      "id": 190,
+      "name": "Bunya County South",
+      "district_id": 77,
+      "district_name": "Mayuge",
+      "region": "Eastern"
+    },
+    {
+      "id": 191,
+      "name": "Bunya County West",
+      "district_id": 77,
+      "district_name": "Mayuge",
+      "region": "Eastern"
+    },
+    {
+      "id": 124,
+      "name": "Bungokho County North",
+      "district_id": 55,
+      "district_name": "Mbale",
+      "region": "Eastern"
+    },
+    {
+      "id": 125,
+      "name": "Bungokho County South",
+      "district_id": 55,
+      "district_name": "Mbale",
+      "region": "Eastern"
+    },
+    {
+      "id": 126,
+      "name": "Mbale Municipality",
+      "district_id": 55,
+      "district_name": "Mbale",
+      "region": "Eastern"
+    },
+    {
+      "id": 127,
+      "name": "Kashari North County",
+      "district_id": 56,
+      "district_name": "Mbarara",
+      "region": "Western"
+    },
+    {
+      "id": 130,
+      "name": "Kashari South County",
+      "district_id": 56,
+      "district_name": "Mbarara",
+      "region": "Western"
+    },
+    {
+      "id": 129,
+      "name": "Mbarara Municipality",
+      "district_id": 56,
+      "district_name": "Mbarara",
+      "region": "Western"
+    },
+    {
+      "id": 128,
+      "name": "Rwampara County",
+      "district_id": 56,
+      "district_name": "Mbarara",
+      "region": "Western"
+    },
+    {
+      "id": 45,
+      "name": "Ruhinda County",
+      "district_id": 17,
+      "district_name": "Mitooma",
+      "region": "Western"
+    },
+    {
+      "id": 46,
+      "name": "Ruhinda North County",
+      "district_id": 17,
+      "district_name": "Mitooma",
+      "region": "Western"
+    },
+    {
+      "id": 236,
+      "name": "Busujju County",
+      "district_id": 96,
+      "district_name": "Mityana",
+      "region": "Central"
+    },
+    {
+      "id": 237,
+      "name": "Mityana County North",
+      "district_id": 96,
+      "district_name": "Mityana",
+      "region": "Central"
+    },
+    {
+      "id": 238,
+      "name": "Mityana County South",
+      "district_id": 96,
+      "district_name": "Mityana",
+      "region": "Central"
+    },
+    {
+      "id": 239,
+      "name": "Mityana Municipality",
+      "district_id": 96,
+      "district_name": "Mityana",
+      "region": "Central"
+    },
+    {
+      "id": 131,
+      "name": "Matheniko County",
+      "district_id": 57,
+      "district_name": "Moroto",
+      "region": "Northern"
+    },
+    {
+      "id": 132,
+      "name": "Moroto Municipality",
+      "district_id": 57,
+      "district_name": "Moroto",
+      "region": "Northern"
+    },
+    {
+      "id": 133,
+      "name": "Tepeth County",
+      "district_id": 57,
+      "district_name": "Moroto",
+      "region": "Northern"
+    },
+    {
+      "id": 304,
+      "name": "West Moyo County",
+      "district_id": 135,
+      "district_name": "Moyo",
+      "region": "Northern"
+    },
+    {
+      "id": 134,
+      "name": "Mawokota County North",
+      "district_id": 58,
+      "district_name": "Mpigi",
+      "region": "Central"
+    },
+    {
+      "id": 135,
+      "name": "Mawokota County South",
+      "district_id": 58,
+      "district_name": "Mpigi",
+      "region": "Central"
+    },
+    {
+      "id": 136,
+      "name": "Buwekula County",
+      "district_id": 59,
+      "district_name": "Mubende",
+      "region": "Central"
+    },
+    {
+      "id": 137,
+      "name": "Kasambya County",
+      "district_id": 59,
+      "district_name": "Mubende",
+      "region": "Central"
+    },
+    {
+      "id": 138,
+      "name": "Mubende Municipality",
+      "district_id": 59,
+      "district_name": "Mubende",
+      "region": "Central"
+    },
+    {
+      "id": 139,
+      "name": "Mukono County North",
+      "district_id": 60,
+      "district_name": "Mukono",
+      "region": "Central"
+    },
+    {
+      "id": 140,
+      "name": "Mukono County South",
+      "district_id": 60,
+      "district_name": "Mukono",
+      "region": "Central"
+    },
+    {
+      "id": 142,
+      "name": "Mukono Municipality",
+      "district_id": 60,
+      "district_name": "Mukono",
+      "region": "Central"
+    },
+    {
+      "id": 141,
+      "name": "Nakifuma County",
+      "district_id": 60,
+      "district_name": "Mukono",
+      "region": "Central"
+    },
+    {
+      "id": 86,
+      "name": "Pian County",
+      "district_id": 41,
+      "district_name": "Nabilatuk",
+      "region": "Northern"
+    },
+    {
+      "id": 211,
+      "name": "Chekwii County (Kadam)",
+      "district_id": 84,
+      "district_name": "Nakapiripirit",
+      "region": "Northern"
+    },
+    {
+      "id": 241,
+      "name": "Nakaseke North County",
+      "district_id": 97,
+      "district_name": "Nakaseke",
+      "region": "Central"
+    },
+    {
+      "id": 240,
+      "name": "Nakaseke South County",
+      "district_id": 97,
+      "district_name": "Nakaseke",
+      "region": "Central"
+    },
+    {
+      "id": 176,
+      "name": "Budyebo County",
+      "district_id": 72,
+      "district_name": "Nakasongola",
+      "region": "Central"
+    },
+    {
+      "id": 175,
+      "name": "Nakasongola County",
+      "district_id": 72,
+      "district_name": "Nakasongola",
+      "region": "Central"
+    },
+    {
+      "id": 287,
+      "name": "Bukooli Island County",
+      "district_id": 123,
+      "district_name": "Namayingo",
+      "region": "Eastern"
+    },
+    {
+      "id": 286,
+      "name": "Bukooli South County",
+      "district_id": 123,
+      "district_name": "Namayingo",
+      "region": "Eastern"
+    },
+    {
+      "id": 77,
+      "name": "Namisindwa County",
+      "district_id": 33,
+      "district_name": "Namisindwa",
+      "region": "Eastern"
+    },
+    {
+      "id": 251,
+      "name": "Bukono County",
+      "district_id": 103,
+      "district_name": "Namutumba",
+      "region": "Eastern"
+    },
+    {
+      "id": 250,
+      "name": "Busiki County",
+      "district_id": 103,
+      "district_name": "Namutumba",
+      "region": "Eastern"
+    },
+    {
+      "id": 47,
+      "name": "Bokora County",
+      "district_id": 18,
+      "district_name": "Napak",
+      "region": "Northern"
+    },
+    {
+      "id": 144,
+      "name": "Nebbi Municipality",
+      "district_id": 61,
+      "district_name": "Nebbi",
+      "region": "Northern"
+    },
+    {
+      "id": 143,
+      "name": "Padyere County",
+      "district_id": 61,
+      "district_name": "Nebbi",
+      "region": "Northern"
+    },
+    {
+      "id": 48,
+      "name": "Ngora County",
+      "district_id": 19,
+      "district_name": "Ngora",
+      "region": "Eastern"
+    },
+    {
+      "id": 288,
+      "name": "Ntoroko County",
+      "district_id": 124,
+      "district_name": "Ntoroko",
+      "region": "Western"
+    },
+    {
+      "id": 145,
+      "name": "Kajara County",
+      "district_id": 62,
+      "district_name": "Ntungamo",
+      "region": "Western"
+    },
+    {
+      "id": 148,
+      "name": "Ntungamo Municipality",
+      "district_id": 62,
+      "district_name": "Ntungamo",
+      "region": "Western"
+    },
+    {
+      "id": 146,
+      "name": "Ruhaama County",
+      "district_id": 62,
+      "district_name": "Ntungamo",
+      "region": "Western"
+    },
+    {
+      "id": 147,
+      "name": "Rushenyi County",
+      "district_id": 62,
+      "district_name": "Ntungamo",
+      "region": "Western"
+    },
+    {
+      "id": 52,
+      "name": "Nwoya County",
+      "district_id": 22,
+      "district_name": "Nwoya",
+      "region": "Northern"
+    },
+    {
+      "id": 301,
+      "name": "Obongi County",
+      "district_id": 136,
+      "district_name": "Obongi",
+      "region": "Northern"
+    },
+    {
+      "id": 61,
+      "name": "Omoro County",
+      "district_id": 27,
+      "district_name": "Omoro",
+      "region": "Northern"
+    },
+    {
+      "id": 62,
+      "name": "Tochi County",
+      "district_id": 27,
+      "district_name": "Omoro",
+      "region": "Northern"
+    },
+    {
+      "id": 270,
+      "name": "Otuke County",
+      "district_id": 114,
+      "district_name": "Otuke",
+      "region": "Northern"
+    },
+    {
+      "id": 252,
+      "name": "Oyam County North",
+      "district_id": 104,
+      "district_name": "Oyam",
+      "region": "Northern"
+    },
+    {
+      "id": 253,
+      "name": "Oyam County South",
+      "district_id": 104,
+      "district_name": "Oyam",
+      "region": "Northern"
+    },
+    {
+      "id": 192,
+      "name": "Aruu County",
+      "district_id": 78,
+      "district_name": "Pader",
+      "region": "Northern"
+    },
+    {
+      "id": 193,
+      "name": "Aruu North County",
+      "district_id": 78,
+      "district_name": "Pader",
+      "region": "Northern"
+    },
+    {
+      "id": 78,
+      "name": "Jonam County",
+      "district_id": 34,
+      "district_name": "Pakwach",
+      "region": "Northern"
+    },
+    {
+      "id": 150,
+      "name": "Agule County",
+      "district_id": 63,
+      "district_name": "Pallisa",
+      "region": "Eastern"
+    },
+    {
+      "id": 151,
+      "name": "Kibale County",
+      "district_id": 63,
+      "district_name": "Pallisa",
+      "region": "Eastern"
+    },
+    {
+      "id": 149,
+      "name": "Pallisa County",
+      "district_id": 63,
+      "district_name": "Pallisa",
+      "region": "Eastern"
+    },
+    {
+      "id": 153,
+      "name": "Buyamba County",
+      "district_id": 64,
+      "district_name": "Rakai",
+      "region": "Central"
+    },
+    {
+      "id": 152,
+      "name": "Kooki County",
+      "district_id": 64,
+      "district_name": "Rakai",
+      "region": "Central"
+    },
+    {
+      "id": 63,
+      "name": "Rubanda County East",
+      "district_id": 28,
+      "district_name": "Rubanda",
+      "region": "Western"
+    },
+    {
+      "id": 64,
+      "name": "Rubanda County West",
+      "district_id": 28,
+      "district_name": "Rubanda",
+      "region": "Western"
+    },
+    {
+      "id": 55,
+      "name": "Bunyaruguru County",
+      "district_id": 24,
+      "district_name": "Rubirizi",
+      "region": "Western"
+    },
+    {
+      "id": 56,
+      "name": "Katerera County",
+      "district_id": 24,
+      "district_name": "Rubirizi",
+      "region": "Western"
+    },
+    {
+      "id": 79,
+      "name": "Rukiga County",
+      "district_id": 35,
+      "district_name": "Rukiga",
+      "region": "Western"
+    },
+    {
+      "id": 154,
+      "name": "Rubabo County",
+      "district_id": 65,
+      "district_name": "Rukungiri",
+      "region": "Western"
+    },
+    {
+      "id": 155,
+      "name": "Rujumbura County",
+      "district_id": 65,
+      "district_name": "Rukungiri",
+      "region": "Western"
+    },
+    {
+      "id": 156,
+      "name": "Rukungiri Municipality",
+      "district_id": 65,
+      "district_name": "Rukungiri",
+      "region": "Western"
+    },
+    {
+      "id": 310,
+      "name": "Rwampara County",
+      "district_id": 137,
+      "district_name": "Rwampara",
+      "region": "Western"
+    },
+    {
+      "id": 289,
+      "name": "Kasilo County",
+      "district_id": 125,
+      "district_name": "Serere",
+      "region": "Eastern"
+    },
+    {
+      "id": 290,
+      "name": "Serere County",
+      "district_id": 125,
+      "district_name": "Serere",
+      "region": "Eastern"
+    },
+    {
+      "id": 34,
+      "name": "Sheema County North",
+      "district_id": 12,
+      "district_name": "Sheema",
+      "region": "Western"
+    },
+    {
+      "id": 35,
+      "name": "Sheema County South",
+      "district_id": 12,
+      "district_name": "Sheema",
+      "region": "Western"
+    },
+    {
+      "id": 36,
+      "name": "Sheema Municipality",
+      "district_id": 12,
+      "district_name": "Sheema",
+      "region": "Western"
+    },
+    {
+      "id": 195,
+      "name": "Budadiri County  West",
+      "district_id": 79,
+      "district_name": "Sironko",
+      "region": "Eastern"
+    },
+    {
+      "id": 194,
+      "name": "Budadiri County East",
+      "district_id": 79,
+      "district_name": "Sironko",
+      "region": "Eastern"
+    },
+    {
+      "id": 159,
+      "name": "Dakabela County",
+      "district_id": 66,
+      "district_name": "Soroti",
+      "region": "Eastern"
+    },
+    {
+      "id": 157,
+      "name": "Soroti County",
+      "district_id": 66,
+      "district_name": "Soroti",
+      "region": "Eastern"
+    },
+    {
+      "id": 158,
+      "name": "Soroti Municipality",
+      "district_id": 66,
+      "district_name": "Soroti",
+      "region": "Eastern"
+    },
+    {
+      "id": 177,
+      "name": "Lwemiyaga County",
+      "district_id": 73,
+      "district_name": "Sembabule",
+      "region": "Central"
+    },
+    {
+      "id": 178,
+      "name": "Mawogola County",
+      "district_id": 73,
+      "district_name": "Sembabule",
+      "region": "Central"
+    },
+    {
+      "id": 179,
+      "name": "Mawogola North County",
+      "district_id": 73,
+      "district_name": "Sembabule",
+      "region": "Central"
+    },
+    {
+      "id": 163,
+      "name": "Tororo Municipality",
+      "district_id": 67,
+      "district_name": "Tororo",
+      "region": "Eastern"
+    },
+    {
+      "id": 164,
+      "name": "Tororo North County",
+      "district_id": 67,
+      "district_name": "Tororo",
+      "region": "Eastern"
+    },
+    {
+      "id": 162,
+      "name": "Tororo South County",
+      "district_id": 67,
+      "district_name": "Tororo",
+      "region": "Eastern"
+    },
+    {
+      "id": 160,
+      "name": "West Budama County North",
+      "district_id": 67,
+      "district_name": "Tororo",
+      "region": "Eastern"
+    },
+    {
+      "id": 161,
+      "name": "West Budama County South",
+      "district_id": 67,
+      "district_name": "Tororo",
+      "region": "Eastern"
+    },
+    {
+      "id": 196,
+      "name": "Busiro County East",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 197,
+      "name": "Busiro County North",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 198,
+      "name": "Busiro County South",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 202,
+      "name": "Entebbe Municipality",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 203,
+      "name": "Kira Municipality",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 199,
+      "name": "Kyadondo County East",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 201,
+      "name": "Makindye-Ssabagabo Municipality",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 200,
+      "name": "Nansana Municipality",
+      "district_id": 80,
+      "district_name": "Wakiso",
+      "region": "Central"
+    },
+    {
+      "id": 204,
+      "name": "Aringa County",
+      "district_id": 81,
+      "district_name": "Yumbe",
+      "region": "Northern"
+    },
+    {
+      "id": 205,
+      "name": "Aringa North County",
+      "district_id": 81,
+      "district_name": "Yumbe",
+      "region": "Northern"
+    },
+    {
+      "id": 206,
+      "name": "Aringa South  County",
+      "district_id": 81,
+      "district_name": "Yumbe",
+      "region": "Northern"
+    },
+    {
+      "id": 271,
+      "name": "Okoro County",
+      "district_id": 115,
+      "district_name": "Zombo",
+      "region": "Northern"
+    },
+    {
+      "id": 272,
+      "name": "Ora County",
+      "district_id": 115,
+      "district_name": "Zombo",
+      "region": "Northern"
+    }
+  ]
+}

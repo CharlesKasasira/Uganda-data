@@ -1,0 +1,236 @@
+{
+  "country": "Uganda",
+  "dataset": "national_parks_and_tourism_sites",
+  "sources": [
+    {
+      "title": "Uganda Wildlife Authority",
+      "url": "https://ugandawildlife.org/"
+    },
+    {
+      "title": "Uganda Tourism Board",
+      "url": "https://utb.go.ug/"
+    },
+    {
+      "title": "UNESCO World Heritage Centre - Uganda",
+      "url": "https://whc.unesco.org/en/statesparties/ug"
+    }
+  ],
+  "national_parks": [
+    {
+      "name": "Bwindi Impenetrable National Park",
+      "region": "Western",
+      "districts": [
+        "Kanungu"
+      ],
+      "known_for": [
+        "mountain gorillas",
+        "montane forest",
+        "UNESCO World Heritage Site"
+      ]
+    },
+    {
+      "name": "Kibale National Park",
+      "region": "Western",
+      "districts": [
+        "Kabarole",
+        "Kamwenge",
+        "Kyenjojo"
+      ],
+      "known_for": [
+        "chimpanzee trekking",
+        "tropical rainforest"
+      ]
+    },
+    {
+      "name": "Kidepo Valley National Park",
+      "region": "Northern",
+      "districts": [
+        "Kaabong",
+        "Karenga"
+      ],
+      "known_for": [
+        "savannah wildlife",
+        "remote wilderness"
+      ]
+    },
+    {
+      "name": "Lake Mburo National Park",
+      "region": "Western",
+      "districts": [
+        "Kiruhura"
+      ],
+      "known_for": [
+        "zebras",
+        "wetland and acacia habitats"
+      ]
+    },
+    {
+      "name": "Mgahinga Gorilla National Park",
+      "region": "Western",
+      "districts": [
+        "Kisoro"
+      ],
+      "known_for": [
+        "gorilla trekking",
+        "Virunga volcanoes"
+      ]
+    },
+    {
+      "name": "Mount Elgon National Park",
+      "region": "Eastern",
+      "districts": [
+        "Bududa",
+        "Manafwa",
+        "Mbale",
+        "Sironko"
+      ],
+      "known_for": [
+        "Mount Elgon",
+        "hiking",
+        "waterfalls"
+      ]
+    },
+    {
+      "name": "Murchison Falls National Park",
+      "region": "Northern/Western",
+      "districts": [
+        "Buliisa",
+        "Kiryandongo",
+        "Masindi",
+        "Nwoya"
+      ],
+      "known_for": [
+        "Murchison Falls",
+        "Nile boat cruises",
+        "big game safari"
+      ]
+    },
+    {
+      "name": "Queen Elizabeth National Park",
+      "region": "Western",
+      "districts": [
+        "Kasese",
+        "Rubirizi",
+        "Rukungiri"
+      ],
+      "known_for": [
+        "Kazinga Channel",
+        "tree-climbing lions",
+        "savannah and crater lakes"
+      ]
+    },
+    {
+      "name": "Rwenzori Mountains National Park",
+      "region": "Western",
+      "districts": [
+        "Bundibugyo",
+        "Kasese",
+        "Ntoroko"
+      ],
+      "known_for": [
+        "alpine mountains",
+        "glaciers",
+        "UNESCO World Heritage Site"
+      ]
+    },
+    {
+      "name": "Semuliki National Park",
+      "region": "Western",
+      "districts": [
+        "Bundibugyo",
+        "Ntoroko"
+      ],
+      "known_for": [
+        "lowland forest",
+        "hot springs",
+        "birding"
+      ]
+    }
+  ],
+  "tourism_sites": [
+    {
+      "name": "Source of the Nile",
+      "type": "river source and attraction",
+      "region": "Eastern",
+      "district_or_city": "Jinja",
+      "known_for": [
+        "Nile source monument",
+        "rafting",
+        "boat trips"
+      ]
+    },
+    {
+      "name": "Sipi Falls",
+      "type": "waterfall",
+      "region": "Eastern",
+      "district_or_city": "Kapchorwa",
+      "known_for": [
+        "waterfalls",
+        "hiking",
+        "coffee tourism"
+      ]
+    },
+    {
+      "name": "Lake Bunyonyi",
+      "type": "lake",
+      "region": "Western",
+      "district_or_city": "Kabale/Rubanda",
+      "known_for": [
+        "island scenery",
+        "canoeing",
+        "highland tourism"
+      ]
+    },
+    {
+      "name": "Tombs of Buganda Kings at Kasubi",
+      "type": "cultural heritage site",
+      "region": "Central",
+      "district_or_city": "Kampala",
+      "known_for": [
+        "Buganda royal heritage",
+        "UNESCO World Heritage Site"
+      ]
+    },
+    {
+      "name": "Uganda Martyrs Shrine Namugongo",
+      "type": "religious pilgrimage site",
+      "region": "Central",
+      "district_or_city": "Wakiso/Kira",
+      "known_for": [
+        "pilgrimage",
+        "Christian heritage"
+      ]
+    },
+    {
+      "name": "Ssese Islands",
+      "type": "island destination",
+      "region": "Central",
+      "district_or_city": "Kalangala",
+      "known_for": [
+        "Lake Victoria islands",
+        "beaches",
+        "eco-tourism"
+      ]
+    },
+    {
+      "name": "Nyero Rock Paintings",
+      "type": "archaeological site",
+      "region": "Eastern",
+      "district_or_city": "Kumi",
+      "known_for": [
+        "rock art",
+        "prehistoric heritage"
+      ]
+    },
+    {
+      "name": "Ziwa Rhino Sanctuary",
+      "type": "wildlife sanctuary",
+      "region": "Central",
+      "district_or_city": "Nakasongola",
+      "known_for": [
+        "rhino tracking",
+        "conservation"
+      ]
+    }
+  ]
+}

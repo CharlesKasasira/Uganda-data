@@ -1,0 +1,1107 @@
+{
+  "country": "Uganda",
+  "dataset": "district_capitals_candidates",
+  "methodology": "A capital candidate is marked as matched when a same-name lower local government appears in the district sub-counties source. Otherwise the district name is used as a fallback label and marked for manual verification.",
+  "same_name_match_count": 93,
+  "manual_verification_needed_count": 43,
+  "sources": [
+    {
+      "title": "kusaasira/uganda-geo-data sub_counties.json",
+      "url": "https://raw.githubusercontent.com/kusaasira/uganda-geo-data/main/src/Uganda/Data/sub_counties.json"
+    },
+    {
+      "title": "Districts of Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Districts_of_Uganda"
+    }
+  ],
+  "districts": [
+    {
+      "district": "Buikwe",
+      "region": "Central",
+      "capital_candidate": "Buikwe",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Buikwe"
+    },
+    {
+      "district": "Bukomansimbi",
+      "region": "Central",
+      "capital_candidate": "Bukomansimbi Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Bukomansimbi Town Council"
+    },
+    {
+      "district": "Butambala",
+      "region": "Central",
+      "capital_candidate": "Butambala",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Buvuma",
+      "region": "Central",
+      "capital_candidate": "Buvuma Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Buvuma Town Council"
+    },
+    {
+      "district": "Gomba",
+      "region": "Central",
+      "capital_candidate": "Gomba",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kalangala",
+      "region": "Central",
+      "capital_candidate": "Kalangala Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kalangala Town Council"
+    },
+    {
+      "district": "Kalungu",
+      "region": "Central",
+      "capital_candidate": "Kalungu",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kalungu"
+    },
+    {
+      "district": "Kampala",
+      "region": "Central",
+      "capital_candidate": "Kampala",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kassanda",
+      "region": "Central",
+      "capital_candidate": "Kassanda",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kassanda"
+    },
+    {
+      "district": "Kayunga",
+      "region": "Central",
+      "capital_candidate": "Kayunga",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kayunga"
+    },
+    {
+      "district": "Kiboga",
+      "region": "Central",
+      "capital_candidate": "Kiboga Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kiboga Town Council"
+    },
+    {
+      "district": "Kyankwanzi",
+      "region": "Central",
+      "capital_candidate": "Kyankwanzi",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kyankwanzi"
+    },
+    {
+      "district": "Kyotera",
+      "region": "Central",
+      "capital_candidate": "Kyotera Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kyotera Town Council"
+    },
+    {
+      "district": "Luweero",
+      "region": "Central",
+      "capital_candidate": "Luweero  Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Luweero  Town Council"
+    },
+    {
+      "district": "Lwengo",
+      "region": "Central",
+      "capital_candidate": "Lwengo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Lwengo"
+    },
+    {
+      "district": "Lyantonde",
+      "region": "Central",
+      "capital_candidate": "Lyantonde",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Lyantonde"
+    },
+    {
+      "district": "Masaka",
+      "region": "Central",
+      "capital_candidate": "Masaka",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Mityana",
+      "region": "Central",
+      "capital_candidate": "Mityana",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Mpigi",
+      "region": "Central",
+      "capital_candidate": "Mpigi Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Mpigi Town Council"
+    },
+    {
+      "district": "Mubende",
+      "region": "Central",
+      "capital_candidate": "Mubende",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Mukono",
+      "region": "Central",
+      "capital_candidate": "Mukono Division",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Mukono Division"
+    },
+    {
+      "district": "Nakaseke",
+      "region": "Central",
+      "capital_candidate": "Nakaseke",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Nakaseke"
+    },
+    {
+      "district": "Nakasongola",
+      "region": "Central",
+      "capital_candidate": "Nakasongola Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Nakasongola Town Council"
+    },
+    {
+      "district": "Rakai",
+      "region": "Central",
+      "capital_candidate": "Rakai Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Rakai Town Council"
+    },
+    {
+      "district": "Sembabule",
+      "region": "Central",
+      "capital_candidate": "Ssembabule Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Ssembabule Town Council"
+    },
+    {
+      "district": "Wakiso",
+      "region": "Central",
+      "capital_candidate": "Wakiso",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Wakiso"
+    },
+    {
+      "district": "Amuria",
+      "region": "Eastern",
+      "capital_candidate": "Amuria Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Amuria Town Council"
+    },
+    {
+      "district": "Budaka",
+      "region": "Eastern",
+      "capital_candidate": "Budaka",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Budaka"
+    },
+    {
+      "district": "Bududa",
+      "region": "Eastern",
+      "capital_candidate": "Bududa",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Bududa"
+    },
+    {
+      "district": "Bugiri",
+      "region": "Eastern",
+      "capital_candidate": "Bugiri",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Bugweri",
+      "region": "Eastern",
+      "capital_candidate": "Bugweri",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Bukedea",
+      "region": "Eastern",
+      "capital_candidate": "Bukedea",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Bukedea"
+    },
+    {
+      "district": "Bukwo",
+      "region": "Eastern",
+      "capital_candidate": "Bukwo Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Bukwo Town Council"
+    },
+    {
+      "district": "Bulambuli",
+      "region": "Eastern",
+      "capital_candidate": "Bulambuli Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Bulambuli Town Council"
+    },
+    {
+      "district": "Busia",
+      "region": "Eastern",
+      "capital_candidate": "Busia",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Butaleja",
+      "region": "Eastern",
+      "capital_candidate": "Butaleja",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Butaleja"
+    },
+    {
+      "district": "Butebo",
+      "region": "Eastern",
+      "capital_candidate": "Butebo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Butebo"
+    },
+    {
+      "district": "Buyende",
+      "region": "Eastern",
+      "capital_candidate": "Buyende",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Buyende"
+    },
+    {
+      "district": "Iganga",
+      "region": "Eastern",
+      "capital_candidate": "Iganga",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Jinja",
+      "region": "Eastern",
+      "capital_candidate": "Jinja",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kaberamaido",
+      "region": "Eastern",
+      "capital_candidate": "Kaberamaido",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kaberamaido"
+    },
+    {
+      "district": "Kalaki",
+      "region": "Eastern",
+      "capital_candidate": "Kalaki",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kalaki"
+    },
+    {
+      "district": "Kaliro",
+      "region": "Eastern",
+      "capital_candidate": "Kaliro Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kaliro Town Council"
+    },
+    {
+      "district": "Kamuli",
+      "region": "Eastern",
+      "capital_candidate": "Kamuli",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kapchorwa",
+      "region": "Eastern",
+      "capital_candidate": "Kapchorwa",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kapelebyong",
+      "region": "Eastern",
+      "capital_candidate": "Kapelebyong",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kapelebyong"
+    },
+    {
+      "district": "Katakwi",
+      "region": "Eastern",
+      "capital_candidate": "Katakwi",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Katakwi"
+    },
+    {
+      "district": "Kibuku",
+      "region": "Eastern",
+      "capital_candidate": "Kibuku",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kibuku"
+    },
+    {
+      "district": "Kumi",
+      "region": "Eastern",
+      "capital_candidate": "Kumi",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kumi"
+    },
+    {
+      "district": "Kween",
+      "region": "Eastern",
+      "capital_candidate": "Kween",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Luuka",
+      "region": "Eastern",
+      "capital_candidate": "Luuka Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Luuka Town Council"
+    },
+    {
+      "district": "Manafwa",
+      "region": "Eastern",
+      "capital_candidate": "Manafwa Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Manafwa Town Council"
+    },
+    {
+      "district": "Mayuge",
+      "region": "Eastern",
+      "capital_candidate": "Mayuge Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Mayuge Town Council"
+    },
+    {
+      "district": "Mbale",
+      "region": "Eastern",
+      "capital_candidate": "Mbale",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Namayingo",
+      "region": "Eastern",
+      "capital_candidate": "Namayingo Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Namayingo Town Council"
+    },
+    {
+      "district": "Namisindwa",
+      "region": "Eastern",
+      "capital_candidate": "Namisindwa Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Namisindwa Town Council"
+    },
+    {
+      "district": "Namutumba",
+      "region": "Eastern",
+      "capital_candidate": "Namutumba",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Namutumba"
+    },
+    {
+      "district": "Ngora",
+      "region": "Eastern",
+      "capital_candidate": "Ngora",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Ngora"
+    },
+    {
+      "district": "Pallisa",
+      "region": "Eastern",
+      "capital_candidate": "Pallisa",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Pallisa"
+    },
+    {
+      "district": "Serere",
+      "region": "Eastern",
+      "capital_candidate": "Serere Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Serere Town Council"
+    },
+    {
+      "district": "Sironko",
+      "region": "Eastern",
+      "capital_candidate": "Sironko Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Sironko Town Council"
+    },
+    {
+      "district": "Soroti",
+      "region": "Eastern",
+      "capital_candidate": "Soroti",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Soroti"
+    },
+    {
+      "district": "Tororo",
+      "region": "Eastern",
+      "capital_candidate": "Tororo",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Abim",
+      "region": "Northern",
+      "capital_candidate": "Abim",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Abim"
+    },
+    {
+      "district": "Adjumani",
+      "region": "Northern",
+      "capital_candidate": "Adjumani Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Adjumani Town Council"
+    },
+    {
+      "district": "Agago",
+      "region": "Northern",
+      "capital_candidate": "Agago Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Agago Town Council"
+    },
+    {
+      "district": "Alebtong",
+      "region": "Northern",
+      "capital_candidate": "Alebtong Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Alebtong Town Council"
+    },
+    {
+      "district": "Amolatar",
+      "region": "Northern",
+      "capital_candidate": "Amolatar Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Amolatar Town Council"
+    },
+    {
+      "district": "Amudat",
+      "region": "Northern",
+      "capital_candidate": "Amudat",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Amudat"
+    },
+    {
+      "district": "Amuru",
+      "region": "Northern",
+      "capital_candidate": "Amuru",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Amuru"
+    },
+    {
+      "district": "Apac",
+      "region": "Northern",
+      "capital_candidate": "Apac",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Apac"
+    },
+    {
+      "district": "Arua",
+      "region": "Northern",
+      "capital_candidate": "Arua",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Dokolo",
+      "region": "Northern",
+      "capital_candidate": "Dokolo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Dokolo"
+    },
+    {
+      "district": "Gulu",
+      "region": "Northern",
+      "capital_candidate": "Gulu",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kaabong",
+      "region": "Northern",
+      "capital_candidate": "Kaabong Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kaabong Town Council"
+    },
+    {
+      "district": "Karenga",
+      "region": "Northern",
+      "capital_candidate": "Karenga",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kitgum",
+      "region": "Northern",
+      "capital_candidate": "Kitgum",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Koboko",
+      "region": "Northern",
+      "capital_candidate": "Koboko",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kole",
+      "region": "Northern",
+      "capital_candidate": "Kole Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kole Town Council"
+    },
+    {
+      "district": "Kotido",
+      "region": "Northern",
+      "capital_candidate": "Kotido",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kotido"
+    },
+    {
+      "district": "Kwania",
+      "region": "Northern",
+      "capital_candidate": "Kwania",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Lamwo",
+      "region": "Northern",
+      "capital_candidate": "Lamwo Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Lamwo Town Council"
+    },
+    {
+      "district": "Lira",
+      "region": "Northern",
+      "capital_candidate": "Lira",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Lira"
+    },
+    {
+      "district": "Madi-Okollo",
+      "region": "Northern",
+      "capital_candidate": "Madi-Okollo",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Maracha",
+      "region": "Northern",
+      "capital_candidate": "Maracha Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Maracha Town Council"
+    },
+    {
+      "district": "Moroto",
+      "region": "Northern",
+      "capital_candidate": "Moroto",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Moyo",
+      "region": "Northern",
+      "capital_candidate": "Moyo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Moyo"
+    },
+    {
+      "district": "Nabilatuk",
+      "region": "Northern",
+      "capital_candidate": "Nabilatuk",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Nabilatuk"
+    },
+    {
+      "district": "Nakapiripirit",
+      "region": "Northern",
+      "capital_candidate": "Nakapiripirit Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Nakapiripirit Town Council"
+    },
+    {
+      "district": "Napak",
+      "region": "Northern",
+      "capital_candidate": "Napak Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Napak Town Council"
+    },
+    {
+      "district": "Nebbi",
+      "region": "Northern",
+      "capital_candidate": "Nebbi",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Nebbi"
+    },
+    {
+      "district": "Nwoya",
+      "region": "Northern",
+      "capital_candidate": "Nwoya Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Nwoya Town Council"
+    },
+    {
+      "district": "Obongi",
+      "region": "Northern",
+      "capital_candidate": "Obongi Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Obongi Town Council"
+    },
+    {
+      "district": "Omoro",
+      "region": "Northern",
+      "capital_candidate": "Omoro Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Omoro Town Council"
+    },
+    {
+      "district": "Otuke",
+      "region": "Northern",
+      "capital_candidate": "Otuke Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Otuke Town Council"
+    },
+    {
+      "district": "Oyam",
+      "region": "Northern",
+      "capital_candidate": "Oyam Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Oyam Town Council"
+    },
+    {
+      "district": "Pader",
+      "region": "Northern",
+      "capital_candidate": "Pader",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Pader"
+    },
+    {
+      "district": "Pakwach",
+      "region": "Northern",
+      "capital_candidate": "Pakwach",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Pakwach"
+    },
+    {
+      "district": "Terego",
+      "region": "Northern",
+      "capital_candidate": "Terego",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": false,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Yumbe",
+      "region": "Northern",
+      "capital_candidate": "Yumbe Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Yumbe Town Council"
+    },
+    {
+      "district": "Zombo",
+      "region": "Northern",
+      "capital_candidate": "Zombo Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Zombo Town Council"
+    },
+    {
+      "district": "Buhweju",
+      "region": "Western",
+      "capital_candidate": "Buhweju",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Buliisa",
+      "region": "Western",
+      "capital_candidate": "Buliisa",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Buliisa"
+    },
+    {
+      "district": "Bundibugyo",
+      "region": "Western",
+      "capital_candidate": "Bundibugyo Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Bundibugyo Town Council"
+    },
+    {
+      "district": "Bunyangabu",
+      "region": "Western",
+      "capital_candidate": "Bunyangabu",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Bushenyi",
+      "region": "Western",
+      "capital_candidate": "Bushenyi",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Hoima",
+      "region": "Western",
+      "capital_candidate": "Hoima",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Ibanda",
+      "region": "Western",
+      "capital_candidate": "Ibanda",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Isingiro",
+      "region": "Western",
+      "capital_candidate": "Isingiro Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Isingiro Town Council"
+    },
+    {
+      "district": "Kabale",
+      "region": "Western",
+      "capital_candidate": "Kabale",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kabarole",
+      "region": "Western",
+      "capital_candidate": "Kabarole",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kagadi",
+      "region": "Western",
+      "capital_candidate": "Kagadi",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kagadi"
+    },
+    {
+      "district": "Kakumiro",
+      "region": "Western",
+      "capital_candidate": "Kakumiro Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kakumiro Town Council"
+    },
+    {
+      "district": "Kamwenge",
+      "region": "Western",
+      "capital_candidate": "Kamwenge",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kamwenge"
+    },
+    {
+      "district": "Kanungu",
+      "region": "Western",
+      "capital_candidate": "Kanungu Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kanungu Town Council"
+    },
+    {
+      "district": "Kasese",
+      "region": "Western",
+      "capital_candidate": "Kasese",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kazo",
+      "region": "Western",
+      "capital_candidate": "Kazo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kazo"
+    },
+    {
+      "district": "Kibaale",
+      "region": "Western",
+      "capital_candidate": "Kibaale Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kibaale Town Council"
+    },
+    {
+      "district": "Kikuube",
+      "region": "Western",
+      "capital_candidate": "Kikuube",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kiruhura",
+      "region": "Western",
+      "capital_candidate": "Kiruhura Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kiruhura Town Council"
+    },
+    {
+      "district": "Kiryandongo",
+      "region": "Western",
+      "capital_candidate": "Kiryandongo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kiryandongo"
+    },
+    {
+      "district": "Kisoro",
+      "region": "Western",
+      "capital_candidate": "Kisoro",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kitagwenda",
+      "region": "Western",
+      "capital_candidate": "Kitagwenda",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Kyegegwa",
+      "region": "Western",
+      "capital_candidate": "Kyegegwa Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kyegegwa Town Council"
+    },
+    {
+      "district": "Kyenjojo",
+      "region": "Western",
+      "capital_candidate": "Kyenjojo Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Kyenjojo Town Council"
+    },
+    {
+      "district": "Masindi",
+      "region": "Western",
+      "capital_candidate": "Masindi",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Mbarara",
+      "region": "Western",
+      "capital_candidate": "Mbarara",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Mitooma",
+      "region": "Western",
+      "capital_candidate": "Mitooma",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Mitooma"
+    },
+    {
+      "district": "Ntoroko",
+      "region": "Western",
+      "capital_candidate": "Ntoroko",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Ntungamo",
+      "region": "Western",
+      "capital_candidate": "Ntungamo",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Ntungamo"
+    },
+    {
+      "district": "Rubanda",
+      "region": "Western",
+      "capital_candidate": "Rubanda Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Rubanda Town Council"
+    },
+    {
+      "district": "Rubirizi",
+      "region": "Western",
+      "capital_candidate": "Rubirizi Town Council",
+      "status": "same_name_lower_local_government_match",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": "Rubirizi Town Council"
+    },
+    {
+      "district": "Rukiga",
+      "region": "Western",
+      "capital_candidate": "Rukiga",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Rukungiri",
+      "region": "Western",
+      "capital_candidate": "Rukungiri",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Rwampara",
+      "region": "Western",
+      "capital_candidate": "Rwampara",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    },
+    {
+      "district": "Sheema",
+      "region": "Western",
+      "capital_candidate": "Sheema",
+      "status": "fallback_to_district_name_requires_manual_verification",
+      "lower_admin_source_available": true,
+      "matched_lower_local_government": null
+    }
+  ]
+}

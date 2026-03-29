@@ -1,0 +1,221 @@
+{
+  "country": "Uganda",
+  "dataset": "cities_and_towns",
+  "sources": [
+    {
+      "title": "List of cities and towns in Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Uganda"
+    },
+    {
+      "title": "Uganda Radio Network - Government Names New Cities",
+      "url": "https://ugandaradionetwork.net/story/govt-names-new-cities"
+    },
+    {
+      "title": "The Monitor - Uganda's new cities to start operations next financial year",
+      "url": "https://www.monitor.co.ug/uganda/news/national/uganda-s-new-cities-to-start-operations-next-financial-year--4678964"
+    }
+  ],
+  "twenty_largest_urban_centres_2014": [
+    {
+      "rank": 1,
+      "name": "Kampala",
+      "region": "Central",
+      "population_2014": 1507082,
+      "latitude": 0.313611,
+      "longitude": 32.581111
+    },
+    {
+      "rank": 2,
+      "name": "Nansana",
+      "region": "Central",
+      "population_2014": 365124,
+      "latitude": 0.363889,
+      "longitude": 32.528611
+    },
+    {
+      "rank": 3,
+      "name": "Kira",
+      "region": "Central",
+      "population_2014": 317157,
+      "latitude": 0.397222,
+      "longitude": 32.638889
+    },
+    {
+      "rank": 4,
+      "name": "Ssabagabo",
+      "region": "Central",
+      "population_2014": 283272,
+      "latitude": 0.242778,
+      "longitude": 32.56
+    },
+    {
+      "rank": 5,
+      "name": "Mbarara",
+      "region": "Western",
+      "population_2014": 195531,
+      "latitude": -0.613333,
+      "longitude": 30.658333
+    },
+    {
+      "rank": 6,
+      "name": "Mukono",
+      "region": "Central",
+      "population_2014": 162710,
+      "latitude": 0.36,
+      "longitude": 32.75
+    },
+    {
+      "rank": 7,
+      "name": "Njeru",
+      "region": "Central",
+      "population_2014": 159549,
+      "latitude": 0.431111,
+      "longitude": 33.147778
+    },
+    {
+      "rank": 8,
+      "name": "Gulu",
+      "region": "Northern",
+      "population_2014": 150306,
+      "latitude": 2.781667,
+      "longitude": 32.299167
+    },
+    {
+      "rank": 9,
+      "name": "Lugazi",
+      "region": "Central",
+      "population_2014": 114524,
+      "latitude": 0.368889,
+      "longitude": 32.940278
+    },
+    {
+      "rank": 10,
+      "name": "Masaka",
+      "region": "Central",
+      "population_2014": 103227,
+      "latitude": -0.341111,
+      "longitude": 31.736111
+    },
+    {
+      "rank": 11,
+      "name": "Kasese",
+      "region": "Western",
+      "population_2014": 101065,
+      "latitude": 0.186667,
+      "longitude": 30.088056
+    },
+    {
+      "rank": 12,
+      "name": "Hoima",
+      "region": "Western",
+      "population_2014": 100099,
+      "latitude": 1.431944,
+      "longitude": 31.3525
+    },
+    {
+      "rank": 13,
+      "name": "Lira",
+      "region": "Northern",
+      "population_2014": 99392,
+      "latitude": 2.247222,
+      "longitude": 32.9
+    },
+    {
+      "rank": 14,
+      "name": "Mityana",
+      "region": "Central",
+      "population_2014": 95428,
+      "latitude": 0.400556,
+      "longitude": 32.042222
+    },
+    {
+      "rank": 15,
+      "name": "Mubende",
+      "region": "Central",
+      "population_2014": 103473,
+      "latitude": 0.5575,
+      "longitude": 31.395
+    },
+    {
+      "rank": 16,
+      "name": "Masindi",
+      "region": "Western",
+      "population_2014": 94438,
+      "latitude": 1.683611,
+      "longitude": 31.722222
+    },
+    {
+      "rank": 17,
+      "name": "Mbale",
+      "region": "Eastern",
+      "population_2014": 92857,
+      "latitude": 1.080556,
+      "longitude": 34.175
+    },
+    {
+      "rank": 18,
+      "name": "Jinja",
+      "region": "Eastern",
+      "population_2014": 76188,
+      "latitude": 0.423333,
+      "longitude": 33.206667
+    },
+    {
+      "rank": 19,
+      "name": "Entebbe",
+      "region": "Central",
+      "population_2014": 70219,
+      "latitude": 0.05,
+      "longitude": 32.46
+    },
+    {
+      "rank": 20,
+      "name": "Kitgum",
+      "region": "Northern",
+      "population_2014": 44719,
+      "latitude": 3.288889,
+      "longitude": 32.877778
+    }
+  ],
+  "approved_city_programme_2020": {
+    "approved_total": 15,
+    "note": "The city rollout was approved in phases in 2020. Later reporting indicated delays for some of the final cities, so the dates below are the announced rollout batches rather than a definitive statement of current legal status.",
+    "announced_batches": [
+      {
+        "announced_operational_date": "2020-07-01",
+        "cities": [
+          "Arua",
+          "Fort Portal",
+          "Gulu",
+          "Jinja",
+          "Masaka",
+          "Mbarara",
+          "Mbale"
+        ]
+      },
+      {
+        "announced_operational_date": "2021-07-01",
+        "cities": [
+          "Hoima",
+          "Lira",
+          "Soroti"
+        ]
+      },
+      {
+        "announced_operational_date": "2022-07-01",
+        "cities": [
+          "Entebbe"
+        ]
+      },
+      {
+        "announced_operational_date": "2023-07-01",
+        "cities": [
+          "Kabale",
+          "Moroto",
+          "Nakasongola",
+          "Wakiso"
+        ]
+      }
+    ]
+  }
+}

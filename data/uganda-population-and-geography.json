@@ -1,0 +1,61 @@
+{
+  "country": "Uganda",
+  "dataset": "population_and_geography",
+  "sources": [
+    {
+      "title": "National Population and Housing Census 2024 - Uganda Bureau of Statistics",
+      "url": "https://www.ubos.org/census-2024/"
+    },
+    {
+      "title": "Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Uganda"
+    },
+    {
+      "title": "Districts of Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Districts_of_Uganda"
+    },
+    {
+      "title": "Rwenzori Mountains National Park - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/684/"
+    }
+  ],
+  "population": {
+    "national_population_2024_preliminary": 45900000,
+    "national_population_2024_note": "UBOS reported Uganda's population at about 45.9 million in the 2024 census preliminary results.",
+    "district_level_units_population_2014": 34634650,
+    "district_level_units_population_est_2023": 45508000,
+    "district_level_units_density_est_2023_per_km2": 218.5
+  },
+  "geography": {
+    "capital": "Kampala",
+    "official_languages": [
+      "English",
+      "Swahili"
+    ],
+    "surface_area_km2": 241550,
+    "district_level_units_area_km2_from_project_dataset": 208288.8,
+    "highest_point": {
+      "name": "Margherita Peak, Mount Stanley",
+      "elevation_m": 5109,
+      "range": "Rwenzori Mountains"
+    },
+    "bordering_countries": [
+      "South Sudan",
+      "Kenya",
+      "Tanzania",
+      "Rwanda",
+      "Democratic Republic of the Congo"
+    ],
+    "major_water_bodies": [
+      "Lake Victoria",
+      "Lake Kyoga",
+      "Lake Albert",
+      "Lake Edward",
+      "Lake George",
+      "Lake Bunyonyi",
+      "River Nile"
+    ],
+    "climate_summary": "Tropical climate moderated by altitude, with two main rainy seasons in much of the country."
+  },
+  "regional_breakdown_reference_file": "uganda-regions.json"
+}

@@ -1,0 +1,1246 @@
+{
+  "country": "Uganda",
+  "dataset": "districts",
+  "administrative_status_as_of": "2020-07-01",
+  "population_estimate_year": 2023,
+  "district_count": 135,
+  "includes_kampala_capital_city": true,
+  "total_units_in_file": 136,
+  "sources": [
+    {
+      "title": "Districts of Uganda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Districts_of_Uganda"
+    },
+    {
+      "title": "Kampala - Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Kampala",
+      "note": "Used to correct Kampala area to 189.0 km2 because the source district table repeats Kalungu's area value."
+    }
+  ],
+  "districts": [
+    {
+      "name": "Buikwe",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 77,
+      "population_2014": 422771,
+      "population_est_2023": 499800,
+      "area_km2": 574.7
+    },
+    {
+      "name": "Bukomansimbi",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 90,
+      "population_2014": 151413,
+      "population_est_2023": 158400,
+      "area_km2": 600.2
+    },
+    {
+      "name": "Butambala",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 92,
+      "population_2014": 100840,
+      "population_est_2023": 110900,
+      "area_km2": 405.6
+    },
+    {
+      "name": "Buvuma",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 78,
+      "population_2014": 89890,
+      "population_est_2023": 154200,
+      "area_km2": 218.3
+    },
+    {
+      "name": "Gomba",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 93,
+      "population_2014": 159922,
+      "population_est_2023": 180300,
+      "area_km2": 1679.3
+    },
+    {
+      "name": "Kalangala",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 83,
+      "population_2014": 54293,
+      "population_est_2023": 74500,
+      "area_km2": 468.3
+    },
+    {
+      "name": "Kalungu",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 91,
+      "population_2014": 183232,
+      "population_est_2023": 189200,
+      "area_km2": 811.6
+    },
+    {
+      "name": "Kampala",
+      "region": "Central",
+      "type": "capital_city",
+      "reference_number": 80,
+      "population_2014": 1507080,
+      "population_est_2023": 1766500,
+      "area_km2": 189
+    },
+    {
+      "name": "Kassanda",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 95,
+      "population_2014": 271544,
+      "population_est_2023": 334100,
+      "area_km2": 1919
+    },
+    {
+      "name": "Kayunga",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 76,
+      "population_2014": 368062,
+      "population_est_2023": 427100,
+      "area_km2": 1587.8
+    },
+    {
+      "name": "Kiboga",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 97,
+      "population_2014": 148218,
+      "population_est_2023": 183300,
+      "area_km2": 1586.9
+    },
+    {
+      "name": "Kyankwanzi",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 98,
+      "population_2014": 214693,
+      "population_est_2023": 323900,
+      "area_km2": 2455.3
+    },
+    {
+      "name": "Kyotera",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 85,
+      "population_2014": 224878,
+      "population_est_2023": 271100,
+      "area_km2": 1752
+    },
+    {
+      "name": "Luweero",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 100,
+      "population_2014": 456958,
+      "population_est_2023": 558100,
+      "area_km2": 2217.6
+    },
+    {
+      "name": "Lwengo",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 87,
+      "population_2014": 274953,
+      "population_est_2023": 297200,
+      "area_km2": 914.7
+    },
+    {
+      "name": "Lyantonde",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 88,
+      "population_2014": 93753,
+      "population_est_2023": 119600,
+      "area_km2": 888.1
+    },
+    {
+      "name": "Masaka",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 84,
+      "population_2014": 297004,
+      "population_est_2023": 364800,
+      "area_km2": 1295.6
+    },
+    {
+      "name": "Mityana",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 96,
+      "population_2014": 328964,
+      "population_est_2023": 378800,
+      "area_km2": 1579.3
+    },
+    {
+      "name": "Mpigi",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 82,
+      "population_2014": 250548,
+      "population_est_2023": 305300,
+      "area_km2": 1207.8
+    },
+    {
+      "name": "Mubende",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 94,
+      "population_2014": 412804,
+      "population_est_2023": 641800,
+      "area_km2": 2711
+    },
+    {
+      "name": "Mukono",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 79,
+      "population_2014": 596804,
+      "population_est_2023": 757500,
+      "area_km2": 1875.1
+    },
+    {
+      "name": "Nakaseke",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 99,
+      "population_2014": 197373,
+      "population_est_2023": 254900,
+      "area_km2": 3477.3
+    },
+    {
+      "name": "Nakasongola",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 101,
+      "population_2014": 181795,
+      "population_est_2023": 233400,
+      "area_km2": 3511.8
+    },
+    {
+      "name": "Rakai",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 86,
+      "population_2014": 291431,
+      "population_est_2023": 338900,
+      "area_km2": 1592
+    },
+    {
+      "name": "Sembabule",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 89,
+      "population_2014": 252597,
+      "population_est_2023": 319300,
+      "area_km2": 2318.4
+    },
+    {
+      "name": "Wakiso",
+      "region": "Central",
+      "type": "district",
+      "reference_number": 81,
+      "population_2014": 1997418,
+      "population_est_2023": 3519300,
+      "area_km2": 1906.7
+    },
+    {
+      "name": "Amuria",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 42,
+      "population_2014": 183348,
+      "population_est_2023": 248500,
+      "area_km2": 1382
+    },
+    {
+      "name": "Budaka",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 64,
+      "population_2014": 207597,
+      "population_est_2023": 278600,
+      "area_km2": 410.4
+    },
+    {
+      "name": "Bududa",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 52,
+      "population_2014": 210173,
+      "population_est_2023": 307200,
+      "area_km2": 250.8
+    },
+    {
+      "name": "Bugiri",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 58,
+      "population_2014": 382913,
+      "population_est_2023": 536400,
+      "area_km2": 1045.9
+    },
+    {
+      "name": "Bugweri",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 60,
+      "population_2014": 164886,
+      "population_est_2023": 205600,
+      "area_km2": 379.1
+    },
+    {
+      "name": "Bukedea",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 46,
+      "population_2014": 203600,
+      "population_est_2023": 291800,
+      "area_km2": 1051.7
+    },
+    {
+      "name": "Bukwo",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 50,
+      "population_2014": 89356,
+      "population_est_2023": 137200,
+      "area_km2": 524.9
+    },
+    {
+      "name": "Bulambuli",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 47,
+      "population_2014": 174513,
+      "population_est_2023": 264500,
+      "area_km2": 651.8
+    },
+    {
+      "name": "Busia",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 56,
+      "population_2014": 323662,
+      "population_est_2023": 416700,
+      "area_km2": 730.9
+    },
+    {
+      "name": "Butaleja",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 62,
+      "population_2014": 244153,
+      "population_est_2023": 332200,
+      "area_km2": 653.1
+    },
+    {
+      "name": "Butebo",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 65,
+      "population_2014": 144971,
+      "population_est_2023": 125700,
+      "area_km2": 237.9
+    },
+    {
+      "name": "Buyende",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 70,
+      "population_2014": 323067,
+      "population_est_2023": 468400,
+      "area_km2": 1880.7
+    },
+    {
+      "name": "Iganga",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 72,
+      "population_2014": 339311,
+      "population_est_2023": 436800,
+      "area_km2": 638.6
+    },
+    {
+      "name": "Jinja",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 74,
+      "population_2014": 471242,
+      "population_est_2023": 535800,
+      "area_km2": 673
+    },
+    {
+      "name": "Kaberamaido",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 39,
+      "population_2014": 105152,
+      "population_est_2023": 148700,
+      "area_km2": 887.5
+    },
+    {
+      "name": "Kalaki",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 40,
+      "population_2014": 109874,
+      "population_est_2023": 155400,
+      "area_km2": 737.1
+    },
+    {
+      "name": "Kaliro",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 71,
+      "population_2014": 236199,
+      "population_est_2023": 317900,
+      "area_km2": 869.9
+    },
+    {
+      "name": "Kamuli",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 75,
+      "population_2014": 486319,
+      "population_est_2023": 596100,
+      "area_km2": 1557
+    },
+    {
+      "name": "Kapchorwa",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 48,
+      "population_2014": 105186,
+      "population_est_2023": 133900,
+      "area_km2": 354.6
+    },
+    {
+      "name": "Kapelebyong",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 43,
+      "population_2014": 87580,
+      "population_est_2023": 112500,
+      "area_km2": 1202
+    },
+    {
+      "name": "Katakwi",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 44,
+      "population_2014": 166231,
+      "population_est_2023": 209700,
+      "area_km2": 2428.8
+    },
+    {
+      "name": "Kibuku",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 66,
+      "population_2014": 202033,
+      "population_est_2023": 278200,
+      "area_km2": 490.2
+    },
+    {
+      "name": "Kumi",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 45,
+      "population_2014": 239268,
+      "population_est_2023": 309500,
+      "area_km2": 1074.6
+    },
+    {
+      "name": "Kween",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 49,
+      "population_2014": 93667,
+      "population_est_2023": 118000,
+      "area_km2": 851.4
+    },
+    {
+      "name": "Luuka",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 73,
+      "population_2014": 238020,
+      "population_est_2023": 281600,
+      "area_km2": 650.1
+    },
+    {
+      "name": "Manafwa",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 54,
+      "population_2014": 153447,
+      "population_est_2023": 186300,
+      "area_km2": 237.7
+    },
+    {
+      "name": "Mayuge",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 59,
+      "population_2014": 473239,
+      "population_est_2023": 615200,
+      "area_km2": 1082.5
+    },
+    {
+      "name": "Mbale",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 63,
+      "population_2014": 488960,
+      "population_est_2023": 639700,
+      "area_km2": 518.8
+    },
+    {
+      "name": "Namayingo",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 57,
+      "population_2014": 215443,
+      "population_est_2023": 247400,
+      "area_km2": 532.9
+    },
+    {
+      "name": "Namisindwa",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 53,
+      "population_2014": 200378,
+      "population_est_2023": 247900,
+      "area_km2": 299.7
+    },
+    {
+      "name": "Namutumba",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 61,
+      "population_2014": 252557,
+      "population_est_2023": 336400,
+      "area_km2": 814.3
+    },
+    {
+      "name": "Ngora",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 68,
+      "population_2014": 141919,
+      "population_est_2023": 178400,
+      "area_km2": 721.4
+    },
+    {
+      "name": "Pallisa",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 67,
+      "population_2014": 241919,
+      "population_est_2023": 399500,
+      "area_km2": 859.3
+    },
+    {
+      "name": "Serere",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 69,
+      "population_2014": 285903,
+      "population_est_2023": 401800,
+      "area_km2": 1965.4
+    },
+    {
+      "name": "Sironko",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 51,
+      "population_2014": 242421,
+      "population_est_2023": 290500,
+      "area_km2": 446.1
+    },
+    {
+      "name": "Soroti",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 41,
+      "population_2014": 296833,
+      "population_est_2023": 401000,
+      "area_km2": 1411.9
+    },
+    {
+      "name": "Tororo",
+      "region": "Eastern",
+      "type": "district",
+      "reference_number": 55,
+      "population_2014": 517080,
+      "population_est_2023": 639700,
+      "area_km2": 1196.4
+    },
+    {
+      "name": "Abim",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 27,
+      "population_2014": 107966,
+      "population_est_2023": 182800,
+      "area_km2": 2752
+    },
+    {
+      "name": "Adjumani",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 12,
+      "population_2014": 225251,
+      "population_est_2023": 240000,
+      "area_km2": 3030.9
+    },
+    {
+      "name": "Agago",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 28,
+      "population_2014": 227792,
+      "population_est_2023": 262500,
+      "area_km2": 3496.8
+    },
+    {
+      "name": "Alebtong",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 31,
+      "population_2014": 227541,
+      "population_est_2023": 286400,
+      "area_km2": 1527.5
+    },
+    {
+      "name": "Amolatar",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 38,
+      "population_2014": 147166,
+      "population_est_2023": 182000,
+      "area_km2": 1758
+    },
+    {
+      "name": "Amudat",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 23,
+      "population_2014": 105769,
+      "population_est_2023": 151900,
+      "area_km2": 1615.4
+    },
+    {
+      "name": "Amuru",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 13,
+      "population_2014": 186696,
+      "population_est_2023": 232500,
+      "area_km2": 3625.9
+    },
+    {
+      "name": "Apac",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 35,
+      "population_2014": 185322,
+      "population_est_2023": 249600,
+      "area_km2": 1791
+    },
+    {
+      "name": "Arua",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 3,
+      "population_2014": 442586,
+      "population_est_2023": 557900,
+      "area_km2": 1217
+    },
+    {
+      "name": "Dokolo",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 37,
+      "population_2014": 183093,
+      "population_est_2023": 232900,
+      "area_km2": 1072.8
+    },
+    {
+      "name": "Gulu",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 16,
+      "population_2014": 275613,
+      "population_est_2023": 352500,
+      "area_km2": 1872
+    },
+    {
+      "name": "Kaabong",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 20,
+      "population_2014": 116346,
+      "population_est_2023": 134400,
+      "area_km2": 4104
+    },
+    {
+      "name": "Karenga",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 19,
+      "population_2014": 51533,
+      "population_est_2023": 73100,
+      "area_km2": 3193
+    },
+    {
+      "name": "Kitgum",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 18,
+      "population_2014": 204048,
+      "population_est_2023": 232900,
+      "area_km2": 3960
+    },
+    {
+      "name": "Koboko",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 1,
+      "population_2014": 206495,
+      "population_est_2023": 287500,
+      "area_km2": 759.7
+    },
+    {
+      "name": "Kole",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 33,
+      "population_2014": 239327,
+      "population_est_2023": 308800,
+      "area_km2": 1071
+    },
+    {
+      "name": "Kotido",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 21,
+      "population_2014": 181050,
+      "population_est_2023": 219700,
+      "area_km2": 3618
+    },
+    {
+      "name": "Kwania",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 36,
+      "population_2014": 183304,
+      "population_est_2023": 234600,
+      "area_km2": 1408
+    },
+    {
+      "name": "Lamwo",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 17,
+      "population_2014": 134371,
+      "population_est_2023": 148100,
+      "area_km2": 5595.8
+    },
+    {
+      "name": "Lira",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 32,
+      "population_2014": 408043,
+      "population_est_2023": 516000,
+      "area_km2": 1328.9
+    },
+    {
+      "name": "Madi-Okollo",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 7,
+      "population_2014": 140188,
+      "population_est_2023": 176800,
+      "area_km2": 2019
+    },
+    {
+      "name": "Maracha",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 2,
+      "population_2014": 186134,
+      "population_est_2023": 219500,
+      "area_km2": 439.1
+    },
+    {
+      "name": "Moroto",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 22,
+      "population_2014": 103432,
+      "population_est_2023": 126300,
+      "area_km2": 3537.6
+    },
+    {
+      "name": "Moyo",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 10,
+      "population_2014": 95951,
+      "population_est_2023": 116400,
+      "area_km2": 1041
+    },
+    {
+      "name": "Nabilatuk",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 25,
+      "population_2014": 68409,
+      "population_est_2023": 102500,
+      "area_km2": 1805
+    },
+    {
+      "name": "Nakapiripirit",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 24,
+      "population_2014": 88281,
+      "population_est_2023": 128100,
+      "area_km2": 2379
+    },
+    {
+      "name": "Napak",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 26,
+      "population_2014": 142224,
+      "population_est_2023": 166200,
+      "area_km2": 4978.4
+    },
+    {
+      "name": "Nebbi",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 5,
+      "population_2014": 238757,
+      "population_est_2023": 306300,
+      "area_km2": 994.2
+    },
+    {
+      "name": "Nwoya",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 14,
+      "population_2014": 133506,
+      "population_est_2023": 314300,
+      "area_km2": 4736.2
+    },
+    {
+      "name": "Obongi",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 11,
+      "population_2014": 43061,
+      "population_est_2023": 52300,
+      "area_km2": 847.1
+    },
+    {
+      "name": "Omoro",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 15,
+      "population_2014": 160732,
+      "population_est_2023": 216400,
+      "area_km2": 1556
+    },
+    {
+      "name": "Otuke",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 30,
+      "population_2014": 104254,
+      "population_est_2023": 150600,
+      "area_km2": 1549.8
+    },
+    {
+      "name": "Oyam",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 34,
+      "population_2014": 383644,
+      "population_est_2023": 491600,
+      "area_km2": 2190.8
+    },
+    {
+      "name": "Pader",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 29,
+      "population_2014": 178004,
+      "population_est_2023": 206700,
+      "area_km2": 3362.5
+    },
+    {
+      "name": "Pakwach",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 6,
+      "population_2014": 158037,
+      "population_est_2023": 219000,
+      "area_km2": 981.7
+    },
+    {
+      "name": "Terego",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 8,
+      "population_2014": 199303,
+      "population_est_2023": 251500,
+      "area_km2": 1102
+    },
+    {
+      "name": "Yumbe",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 9,
+      "population_2014": 484822,
+      "population_est_2023": 775000,
+      "area_km2": 2393
+    },
+    {
+      "name": "Zombo",
+      "region": "Northern",
+      "type": "district",
+      "reference_number": 4,
+      "population_2014": 240081,
+      "population_est_2023": 306100,
+      "area_km2": 897.6
+    },
+    {
+      "name": "Buhweju",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 122,
+      "population_2014": 120720,
+      "population_est_2023": 156900,
+      "area_km2": 687.1
+    },
+    {
+      "name": "Buliisa",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 104,
+      "population_2014": 113161,
+      "population_est_2023": 171300,
+      "area_km2": 1141
+    },
+    {
+      "name": "Bundibugyo",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 111,
+      "population_2014": 224387,
+      "population_est_2023": 285000,
+      "area_km2": 848.2
+    },
+    {
+      "name": "Bunyangabu",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 112,
+      "population_2014": 170247,
+      "population_est_2023": 208000,
+      "area_km2": 498.3
+    },
+    {
+      "name": "Bushenyi",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 123,
+      "population_2014": 234443,
+      "population_est_2023": 254200,
+      "area_km2": 942.3
+    },
+    {
+      "name": "Hoima",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 105,
+      "population_2014": 305531,
+      "population_est_2023": 413100,
+      "area_km2": 1566
+    },
+    {
+      "name": "Ibanda",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 118,
+      "population_2014": 249625,
+      "population_est_2023": 290900,
+      "area_km2": 964.8
+    },
+    {
+      "name": "Isingiro",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 127,
+      "population_2014": 486360,
+      "population_est_2023": 658100,
+      "area_km2": 2655.6
+    },
+    {
+      "name": "Kabale",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 136,
+      "population_2014": 230609,
+      "population_est_2023": 256900,
+      "area_km2": 620
+    },
+    {
+      "name": "Kabarole",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 113,
+      "population_2014": 298989,
+      "population_est_2023": 357500,
+      "area_km2": 1312
+    },
+    {
+      "name": "Kagadi",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 109,
+      "population_2014": 351033,
+      "population_est_2023": 474700,
+      "area_km2": 1411
+    },
+    {
+      "name": "Kakumiro",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 107,
+      "population_2014": 293108,
+      "population_est_2023": 601900,
+      "area_km2": 1668
+    },
+    {
+      "name": "Kamwenge",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 116,
+      "population_2014": 270668,
+      "population_est_2023": 372000,
+      "area_km2": 1693
+    },
+    {
+      "name": "Kanungu",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 132,
+      "population_2014": 252144,
+      "population_est_2023": 235400,
+      "area_km2": 1274
+    },
+    {
+      "name": "Kasese",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 120,
+      "population_2014": 694987,
+      "population_est_2023": 843900,
+      "area_km2": 3199
+    },
+    {
+      "name": "Kazo",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 117,
+      "population_2014": 151023,
+      "population_est_2023": 240400,
+      "area_km2": 1556
+    },
+    {
+      "name": "Kibaale",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 108,
+      "population_2014": 140947,
+      "population_est_2023": 234800,
+      "area_km2": 1165
+    },
+    {
+      "name": "Kikuube",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 106,
+      "population_2014": 267455,
+      "population_est_2023": 414400,
+      "area_km2": 2097
+    },
+    {
+      "name": "Kiruhura",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 126,
+      "population_2014": 177054,
+      "population_est_2023": 205300,
+      "area_km2": 3043
+    },
+    {
+      "name": "Kiryandongo",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 102,
+      "population_2014": 266197,
+      "population_est_2023": 339200,
+      "area_km2": 3624.1
+    },
+    {
+      "name": "Kisoro",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 133,
+      "population_2014": 281705,
+      "population_est_2023": 332200,
+      "area_km2": 644.6
+    },
+    {
+      "name": "Kitagwenda",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 119,
+      "population_2014": 143786,
+      "population_est_2023": 197800,
+      "area_km2": 715.6
+    },
+    {
+      "name": "Kyegegwa",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 115,
+      "population_2014": 281637,
+      "population_est_2023": 551900,
+      "area_km2": 1747
+    },
+    {
+      "name": "Kyenjojo",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 114,
+      "population_2014": 422204,
+      "population_est_2023": 584400,
+      "area_km2": 2350.1
+    },
+    {
+      "name": "Masindi",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 103,
+      "population_2014": 291113,
+      "population_est_2023": 366900,
+      "area_km2": 3923
+    },
+    {
+      "name": "Mbarara",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 125,
+      "population_2014": 344904,
+      "population_est_2023": 414000,
+      "area_km2": 1242
+    },
+    {
+      "name": "Mitooma",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 130,
+      "population_2014": 183444,
+      "population_est_2023": 198900,
+      "area_km2": 542.8
+    },
+    {
+      "name": "Ntoroko",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 110,
+      "population_2014": 67005,
+      "population_est_2023": 80700,
+      "area_km2": 1236
+    },
+    {
+      "name": "Ntungamo",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 129,
+      "population_2014": 483841,
+      "population_est_2023": 569200,
+      "area_km2": 2051
+    },
+    {
+      "name": "Rubanda",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 134,
+      "population_2014": 196896,
+      "population_est_2023": 213400,
+      "area_km2": 689.8
+    },
+    {
+      "name": "Rubirizi",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 121,
+      "population_2014": 129149,
+      "population_est_2023": 151500,
+      "area_km2": 985
+    },
+    {
+      "name": "Rukiga",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 135,
+      "population_2014": 100726,
+      "population_est_2023": 107200,
+      "area_km2": 426.3
+    },
+    {
+      "name": "Rukungiri",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 131,
+      "population_2014": 314694,
+      "population_est_2023": 342000,
+      "area_km2": 1444.9
+    },
+    {
+      "name": "Rwampara",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 128,
+      "population_2014": 127725,
+      "population_est_2023": 153100,
+      "area_km2": 574.7
+    },
+    {
+      "name": "Sheema",
+      "region": "Western",
+      "type": "district",
+      "reference_number": 124,
+      "population_2014": 207343,
+      "population_est_2023": 226300,
+      "area_km2": 699.1
+    }
+  ]
+}
