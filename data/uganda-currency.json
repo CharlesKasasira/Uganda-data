@@ -1,0 +1,223 @@
+{
+  "country": "Uganda",
+  "dataset": "currency",
+  "sources_checked_on": "2026-12-17",
+  "currency": {
+    "name": "Uganda Shilling",
+    "iso_4217_code": "UGX",
+    "iso_4217_numeric_code": "800",
+    "iso_4217_minor_unit_digits": 0,
+    "issuer": "Bank of Uganda",
+    "source_ids": ["iso_4217", "bank_history"]
+  },
+  "denominations": {
+    "unit": "shillings",
+    "banknotes_2010_series": [1000, 2000, 5000, 10000, 20000, 50000],
+    "coins": [1, 2, 5, 10, 50, 100, 200, 500, 1000],
+    "source_ids": ["know_your_money"]
+  },
+  "denomination_designs": {
+    "banknotes_2010_series": [
+      {
+        "denomination_shillings": 1000,
+        "front": "Nyero rock paintings in Kumi and savannah grassland.",
+        "back": "A Uganda kob and the Independence Monument."
+      },
+      {
+        "denomination_shillings": 2000,
+        "front": "The source of the River Nile, the monument at Njeru and a pattern based on a neck ornament.",
+        "back": "A tilapia and the Independence Monument."
+      },
+      {
+        "denomination_shillings": 5000,
+        "front": "The war memorial at Constitution Square, the Rwenzori Mountains and a basketry pattern.",
+        "back": "A weaver bird and the Independence Monument."
+      },
+      {
+        "denomination_shillings": 10000,
+        "front": "The Key to Success Monument at Kyambogo University, Sipi Falls and decorated pots.",
+        "back": "A banana plant and the Independence Monument."
+      },
+      {
+        "denomination_shillings": 20000,
+        "front": "The Centenary Monument in Kampala, Ndali crater lake and drums.",
+        "back": "A long-horned bull and the Independence Monument."
+      },
+      {
+        "denomination_shillings": 50000,
+        "front": "The Stride monument near Parliament, Bwindi rainforest and shields.",
+        "back": "Mountain gorillas and the Independence Monument."
+      }
+    ],
+    "coin_side_convention": "Front and back follow the Bank of Uganda's illustrated guide, which labels the side with the crop or animal as the front and the side with the national coat of arms as the back.",
+    "coins": [
+      {
+        "denomination_shillings": 1,
+        "front": "Cotton sprigs around the numeral 1, with a sack below.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 2,
+        "front": "Cotton sprigs around the numeral 2, with a sack below.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 5,
+        "front": "Coffee plants, a basket and the numeral 5.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 10,
+        "front": "Coffee plants, a basket and the numeral 10.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 50,
+        "front": "The head of a Uganda kob.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 100,
+        "front": "A long-horned bull.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 200,
+        "front": "A tilapia.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 500,
+        "front": "The head of a crested crane.",
+        "back": "Uganda's national coat of arms."
+      },
+      {
+        "denomination_shillings": 1000,
+        "front": "A crested crane wading in water beside the dates 1962–2012, marking 50 years of independence.",
+        "back": "Uganda's national coat of arms."
+      }
+    ],
+    "source_ids": [
+      "know_your_money"
+    ],
+    "source_pages": "Know Your Money, printed page 20 (coins) and pages 24–25 (banknotes)."
+  },
+  "currency_history": [
+    {
+      "year": 1966,
+      "event": "First national currency series",
+      "detail": "The Bank of Uganda took over currency issuance from the East African Currency Board. Coins in the first series included cent and shilling denominations.",
+      "source_ids": ["bank_history", "historical_issues"]
+    },
+    {
+      "year": 1967,
+      "event": "Transition from East African currency",
+      "detail": "The Bank issued its first coin on 2 January. East African Currency Board notes ceased to be legal tender in Uganda on 1 April.",
+      "source_ids": ["bank_history"]
+    },
+    {
+      "year": 1973,
+      "event": "Idi Amin banknote series",
+      "detail": "The new notes carried a portrait of President Idi Amin.",
+      "source_ids": ["historical_issues"]
+    },
+    {
+      "year": 1979,
+      "event": "Bank of Uganda building on banknotes",
+      "detail": "An illustration of the central bank building replaced Amin's portrait.",
+      "source_ids": ["historical_issues"]
+    },
+    {
+      "year": 1982,
+      "end_year": 1983,
+      "event": "New issues under Milton Obote",
+      "detail": "The 1982 issue retained the previous denominations. In 1983 the Bank introduced 500- and 1,000-shilling notes bearing President Milton Obote's portrait.",
+      "source_ids": ["historical_issues"]
+    },
+    {
+      "year": 1985,
+      "end_year": 1986,
+      "event": "National emblem on banknotes",
+      "detail": "The new design placed the national emblem inside an outline of Uganda where Obote's portrait had appeared.",
+      "source_ids": ["historical_issues"]
+    },
+    {
+      "year": 1987,
+      "event": "Shilling redenomination",
+      "detail": "The May currency reform set the value of one new shilling at 100 old shillings.",
+      "source_ids": ["currency_reform"]
+    },
+    {
+      "year": 2010,
+      "event": "Redesigned banknote series",
+      "detail": "The Bank introduced a 2,000-shilling note alongside five redesigned denominations.",
+      "source_ids": ["series_launch", "know_your_money"]
+    },
+    {
+      "year": 2012,
+      "event": "50th independence anniversary coin",
+      "denomination_shillings": 1000,
+      "detail": "The Bank issued this commemorative coin for everyday transactions to mark 50 years of Uganda's independence.",
+      "source_ids": ["know_your_money"]
+    }
+  ],
+  "checking_a_banknote": {
+    "series_year": 2010,
+    "feel": "Run a finger over the raised denomination mark.",
+    "look": "Hold the note up to light. Look for the crane's head with the note's value below its beak, and check that the security thread forms an unbroken line.",
+    "tilt": [
+      {
+        "denominations_shillings": [1000, 2000, 5000],
+        "feature": "The purple patch turns green as the viewing angle changes."
+      },
+      {
+        "denominations_shillings": [10000, 20000, 50000],
+        "feature": "The green patch turns blue. A bright diagonal line appears to move as the note tilts."
+      }
+    ],
+    "source_ids": ["know_your_money"]
+  },
+  "damaged_banknotes": {
+    "where_to_take_a_note": "Present the damaged note at any commercial bank or Bank of Uganda branch for assessment.",
+    "what_to_preserve": "Keep the remaining pieces, especially those showing the serial number, printed value and signature. These help the bank identify and assess the note.",
+    "redemption": "A qualifying note is exchanged at face value, free of charge. The bank decides eligibility after examining the note.",
+    "source_ids": ["currency_exchange", "know_your_money"]
+  },
+  "sources": [
+    {
+      "id": "iso_4217",
+      "title": "SIX, ISO 4217 Amendment 155",
+      "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/amendments/dl_currency_iso_amendment_155.pdf"
+    },
+    {
+      "id": "bank_history",
+      "title": "Bank of Uganda, History and Legacy",
+      "url": "https://bou.or.ug/history_legacy"
+    },
+    {
+      "id": "historical_issues",
+      "title": "New Vision, Cowries to notes: The story of Uganda's money",
+      "url": "https://www.newvision.co.ug/news/1299666/cowries-notes-story-uganda-money"
+    },
+    {
+      "id": "currency_reform",
+      "title": "Bank of Uganda Staff Papers Journal, Vol. 1 No. 2 (2007), exchange rate policy in Uganda",
+      "url": "https://archive.bou.or.ug/bou/bou-downloads/research/Staff_Papers/Vols/All/Bank_of_Uganda_Staff_Papersx_Vol_1x_No._2x_2007.pdf#page=8"
+    },
+    {
+      "id": "series_launch",
+      "title": "Central Banking, Uganda gives banknotes a facelift",
+      "url": "https://www.centralbanking.com/central-banking/news/1604174/uganda-banknotes-facelift"
+    },
+    {
+      "id": "know_your_money",
+      "title": "Bank of Uganda, Know Your Money (2018), illustrated guide to notes, coins and redemption",
+      "url": "https://bou.or.ug/uploads/Know_Your_Money_Comic_Book_Final_Aug_2_2018_722042c5a5.pdf"
+    },
+    {
+      "id": "currency_exchange",
+      "title": "Bank of Uganda, Our Services: Currency exchange",
+      "url": "https://www.bou.or.ug/bou_services"
+    }
+  ]
+}
