@@ -1,0 +1,41 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Icon from "../components/Icon.astro";
+import { catalogue, datasets } from "../lib/catalog";
+const size = (bytes: number) =>
+  bytes >= 1_000_000
+    ? (bytes / 1_000_000).toFixed(1) + " MB"
+    : Math.ceil(bytes / 1000) + " KB";
+---
+
+<Layout
+  title="Data downloads"
+  description="Download UgandaData's curated JSON datasets for geography, local administration, tourism and currency."
+>
+  <div class="wrap">
+    <header class="intro">
+      <p class="kicker">Data library</p>
+      <h1>Data downloads</h1>
+      <p class="lead">
+        Download any of the {datasets.length} curated datasets as JSON. Each
+        file has a stable address you can use in your own project.
+      </p>
+    </header>
+    {catalogue.map((group) => (
+      <section class="block">
+        <h2>{group.title}</h2>
+        {group.files.map((file) => (
+          <a class="download-row" href={file.url} download={file.filename}>
+            <div>
+              <strong>{file.title}</strong>
+              <code>{file.filename}</code>
+            </div>
+            <span class="file-size">{size(file.bytes)}</span>
+            <Icon name="downloads" size={19} />
+            <span class="sr-only">Download JSON</span>
+          </a>
+        ))}
+      </section>
+    ))}
+  </div>
+</Layout>

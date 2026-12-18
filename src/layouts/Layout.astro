@@ -1,0 +1,73 @@
+---
+import Icon from "../components/Icon.astro";
+import "../styles/site.css";
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const links = [
+  ["/", "Overview"],
+  ["/districts/", "Districts"],
+  ["/currency/", "Currency"],
+  ["/downloads/", "Downloads"],
+];
+const path = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f8f8f1" />
+    <title>{title} · UgandaData</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header class="header">
+      <div class="wrap header-in">
+        <a class="brand" href="/">
+          <span class="brandmark">
+            <Icon name="atlas" size={25} />
+          </span>
+          UgandaData
+        </a>
+        <nav aria-label="Main navigation">
+          {links.map(([href, text]) => (
+            <a
+              href={href}
+              aria-current={
+                (href === "/" ? path === "/" : path.startsWith(href))
+                  ? "page"
+                  : undefined
+              }
+            >
+              {text}
+            </a>
+          ))}
+        </nav>
+        <a class="repo" href="https://github.com/CharlesKasasira/Uganda-data">
+          <Icon name="github" size={18} /> GitHub
+        </a>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer>
+      <div class="wrap footer-in">
+        <a class="brand" href="/">
+          <Icon name="atlas" />
+          UgandaData
+        </a>
+        <span>A public reference atlas of Uganda.</span>
+        <a href="/downloads/">Download the data</a>
+      </div>
+    </footer>
+  </body>
+</html>

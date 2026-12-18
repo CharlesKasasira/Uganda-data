@@ -1,0 +1,97 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { districts, districtData, slug } from "../../lib/districts";
+import { number } from "../../lib/catalog";
+import lower from "../../../data/uganda-lower-administrative-units.json";
+export function getStaticPaths() {
+  return districts.map((d) => ({
+    params: { district: slug(d.name) },
+    props: { d },
+  }));
+}
+const { d } = Astro.props;
+const local = lower.district_summaries.find((s) => s.district === d.name);
+---
+
+<Layout
+  title={d.name}
+  description={`Population, land area and administrative data for ${d.name}, Uganda.`}
+>
+  <div class="wrap">
+    <header class="intro">
+      <a class="crumb" href="/districts/">
+        District directory
+      </a>
+      <p class="kicker">{d.region} region</p>
+      <h1>{d.name}</h1>
+      <p class="lead">
+        {d.name === "Kampala" ? "Capital city" : "District"} in Uganda’s{" "}
+        {d.region.toLowerCase()} region.
+      </p>
+    </header>
+    <section class="block">
+      <h2>District profile</h2>
+      <dl class="metrics">
+        <div>
+          <dt>Population, 2014</dt>
+          <dd>{number(d.population_2014)}</dd>
+        </div>
+        <div>
+          <dt>Population estimate, 2023</dt>
+          <dd>{number(d.population_est_2023)}</dd>
+        </div>
+        <div>
+          <dt>Area</dt>
+          <dd>{number(d.area_km2)} km²</dd>
+        </div>
+      </dl>
+    </section>
+    <section class="block">
+      <h2>Local administration</h2>
+      {local?.lower_admin_source_available ? (
+        <dl class="metrics">
+          {[
+            ["Counties", local.counties_count],
+            ["Sub-counties", local.sub_counties_count],
+            ["Parishes", local.parishes_count],
+            ["Villages", local.villages_count],
+          ].map(([label, value]) => (
+            <div>
+              <dt>{label}</dt>
+              <dd>
+                {typeof value === "number" ? number(value) : "Unavailable"}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      ) : (
+        <p>
+          Local administrative counts for {d.name} are unavailable in this
+          source snapshot.
+        </p>
+      )}
+    </section>
+    <section class="block sources">
+      <h2>Sources &amp; data</h2>
+      <p>
+        Administrative snapshot as of {districtData.administrative_status_as_of}
+        .
+      </p>
+      <ul>
+        {districtData.sources.map((s) => (
+          <li>
+            <a href={s.url}>{s.title}</a>
+          </li>
+        ))}
+      </ul>
+      <div class="section-links">
+        <a href="/data/uganda-districts.json" download>
+          Districts JSON
+        </a>
+        <a href="/data/uganda-lower-administrative-units.json" download>
+          Administrative units JSON
+        </a>
+      </div>
+    </section>
+  </div>
+</Layout>

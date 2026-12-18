@@ -1,0 +1,80 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { currency, currencyGroups } from "../../../lib/currency";
+import { number } from "../../../lib/catalog";
+export function getStaticPaths() {
+  return currencyGroups.flatMap((group) =>
+    group.designs.map((design) => ({
+      params: {
+        kind: group.kind,
+        value: String(design.denomination_shillings),
+      },
+      props: { group, design },
+    })),
+  );
+}
+const { group, design } = Astro.props;
+const label =
+  number(design.denomination_shillings) +
+  "-shilling " +
+  group.item.toLowerCase();
+const source = currency.sources.find((s) => s.id === "know_your_money")!;
+const page =
+  group.kind === "coins" ? 22 : design.denomination_shillings < 10000 ? 26 : 27;
+---
+
+<Layout
+  title={label}
+  description={`Front and back designs of the Ugandan ${label}.`}
+>
+  <div class="wrap">
+    <header class="intro">
+      <a class="crumb" href={"/currency/#" + group.kind}>
+        Currency guide / {group.name}
+      </a>
+      <p class="kicker">
+        {group.kind === "banknotes"
+          ? "2010 banknote series"
+          : design.denomination_shillings === 1000
+            ? "2012 independence anniversary"
+            : "Uganda shilling"}
+      </p>
+      <h1>{label}</h1>
+    </header>
+    <section class="block">
+      <div class="sides">
+        <div>
+          <h2>Front</h2>
+          <p>{design.front}</p>
+        </div>
+        <div>
+          <h2>Back</h2>
+          <p>{design.back}</p>
+        </div>
+      </div>
+      <p class="source-note">
+        {group.kind === "coins" &&
+          currency.denomination_designs.coin_side_convention + " "}
+        See the illustration in the{" "}
+        <a href={source.url + "#page=" + page}>Bank of Uganda guide</a>.
+      </p>
+    </section>
+    <section class="block">
+      <h2>{group.name} by value</h2>
+      <div class="nav-denoms">
+        {group.designs.map((d) => (
+          <a
+            aria-current={
+              d.denomination_shillings === design.denomination_shillings
+                ? "page"
+                : undefined
+            }
+            href={`/currency/${group.kind}/${d.denomination_shillings}/`}
+          >
+            {number(d.denomination_shillings)} UGX
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</Layout>

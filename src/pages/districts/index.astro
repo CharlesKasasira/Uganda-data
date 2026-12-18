@@ -1,0 +1,134 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Icon from "../../components/Icon.astro";
+import { districtData, districts, regions, slug } from "../../lib/districts";
+import { number } from "../../lib/catalog";
+---
+
+<Layout
+  title="District directory"
+  description="Find and compare Uganda's districts by name, region, population and area."
+>
+  <div class="wrap">
+    <header class="intro">
+      <p class="kicker">Geography</p>
+      <h1>District directory</h1>
+      <p class="lead">
+        Browse {districtData.district_count} districts and Kampala Capital City.
+        Select a name for its population, area and local administrative units.
+      </p>
+    </header>
+    <section class="block">
+      <form id="filters" class="filters" role="search">
+        <div class="field search-field">
+          <label for="query">District name</label>
+          <div class="input-wrap">
+            <Icon name="search" size={18} />
+            <input
+              name="q"
+              id="query"
+              type="search"
+              placeholder="Search districts…"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+        <div class="field">
+          <label for="region">Region</label>
+          <select name="region" id="region">
+            <option value="">All regions</option>
+            {regions.map((r) => (
+              <option>{r}</option>
+            ))}
+          </select>
+        </div>
+        <button class="button" type="reset">
+          Clear filters
+        </button>
+      </form>
+      <p id="count" class="count" aria-live="polite">
+        {districts.length} results
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption class="sr-only">
+            Districts with population estimates for 2023 and area in square
+            kilometres
+          </caption>
+          <thead>
+            <tr>
+              <th>District or city</th>
+              <th>Region</th>
+              <th class="num">Population est. 2023</th>
+              <th class="num desktop-col">Area (km²)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {districts.map((d) => (
+              <tr data-name={d.name.toLowerCase()} data-region={d.region}>
+                <td>
+                  <a href={"/districts/" + slug(d.name) + "/"}>{d.name}</a>
+                </td>
+                <td>{d.region}</td>
+                <td class="num">{number(d.population_est_2023)}</td>
+                <td class="num desktop-col">{number(d.area_km2)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="empty" id="empty" hidden>
+        No districts match these filters. Try another name or clear the region.
+      </p>
+      <p class="source-note">
+        Administrative snapshot as of {districtData.administrative_status_as_of}
+        .{" "}
+        <a href="/data/uganda-districts.json" download>
+          Download districts JSON
+        </a>
+        .
+      </p>
+    </section>
+  </div>
+</Layout>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#filters")!;
+  const query = document.querySelector<HTMLInputElement>("#query")!;
+  const region = document.querySelector<HTMLSelectElement>("#region")!;
+  const rows = Array.from(
+    document.querySelectorAll<HTMLTableRowElement>("tr[data-name]"),
+  );
+  const params = new URLSearchParams(location.search);
+  query.value = params.get("q") ?? "";
+  if (Array.from(region.options).some((o) => o.value === params.get("region")))
+    region.value = params.get("region")!;
+  function filter() {
+    const term = query.value.toLowerCase().trim();
+    let count = 0;
+    for (const row of rows) {
+      row.hidden =
+        !row.dataset.name!.includes(term) ||
+        Boolean(region.value && region.value !== row.dataset.region);
+      if (!row.hidden) count++;
+    }
+    document.querySelector("#count")!.textContent =
+      count + " " + (count === 1 ? "result" : "results");
+    (document.querySelector("#empty") as HTMLElement).hidden = count !== 0;
+    const url = new URL(location.href);
+    for (const [key, val] of [
+      ["q", query.value.trim()],
+      ["region", region.value],
+    ]) {
+      if (val) url.searchParams.set(key, val);
+      else url.searchParams.delete(key);
+    }
+    history.replaceState(null, "", url);
+  }
+  form.addEventListener("input", filter);
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    filter();
+  });
+  form.addEventListener("reset", () => requestAnimationFrame(filter));
+  filter();
+</script>

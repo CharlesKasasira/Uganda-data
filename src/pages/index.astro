@@ -1,0 +1,126 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Icon from "../components/Icon.astro";
+import districts from "../../data/uganda-districts.json";
+import regions from "../../data/uganda-regions.json";
+import currency from "../../data/uganda-currency.json";
+import { datasets } from "../lib/catalog";
+const sections = [
+  {
+    icon: "districts",
+    href: "/districts/",
+    title: "District directory",
+    description:
+      "Find a district by name or region, then explore its population, area and local administration.",
+    meta: `${districts.district_count} districts + Kampala`,
+  },
+  {
+    icon: "currency",
+    href: "/currency/",
+    title: "Currency guide",
+    description:
+      "Look at both sides of the Uganda shilling, from the smallest coin to the largest banknote.",
+    meta: `${currency.denominations.banknotes_2010_series.length} banknotes · ${currency.denominations.coins.length} coins`,
+  },
+  {
+    icon: "downloads",
+    href: "/downloads/",
+    title: "Data downloads",
+    description:
+      "Get the underlying JSON files for your own maps, research and applications.",
+    meta: `${datasets.length} JSON datasets`,
+  },
+] as const;
+---
+
+<Layout
+  title="Overview"
+  description="Explore the districts, currency and public datasets of Uganda in a searchable reference atlas."
+>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">
+          <span class="flag" aria-hidden="true"></span>Public data atlas
+        </p>
+        <h1>
+          Uganda, in
+          <br />
+          <span>detail.</span>
+        </h1>
+        <p class="lead">
+          A field guide to Uganda’s districts, currency and geography, drawn
+          from public datasets.
+        </p>
+        <div class="actions">
+          <a class="button solid" href="/districts/">
+            <Icon name="districts" size={19} /> Explore districts
+          </a>
+          <a class="text-button" href="/downloads/">
+            Browse datasets
+          </a>
+        </div>
+      </div>
+      <figure class="map-plate">
+        <img
+          src="/images/uganda-relief.webp"
+          alt="Relief map of Uganda and its neighbours, with Kampala marked on the northern shore of Lake Victoria."
+          width="1500"
+          height="1030"
+          fetchpriority="high"
+        />
+        <figcaption>
+          <span>
+            <i></i> Uganda &amp; neighbouring countries
+          </span>
+          <span>East Africa</span>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="collection">
+      <div class="section-title">
+        <div>
+          <h2>Explore the atlas</h2>
+        </div>
+      </div>
+      <div class="cards">
+        {sections.map((s) => (
+          <a class="card" href={s.href}>
+            <div class={"icon-tile " + s.icon}>
+              <Icon name={s.icon} size={25} />
+            </div>
+            <h3>{s.title}</h3>
+            <p>{s.description}</p>
+            <span class="card-meta">{s.meta}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+    <section class="atlas-facts">
+      <h2>Uganda at a glance</h2>
+      <dl>
+        <div>
+          <dt>Capital city</dt>
+          <dd>Kampala</dd>
+        </div>
+        <div>
+          <dt>Geographic regions</dt>
+          <dd>{regions.region_count}</dd>
+        </div>
+        <div>
+          <dt>Currency code</dt>
+          <dd>{currency.currency.iso_4217_code}</dd>
+        </div>
+      </dl>
+    </section>
+    <p class="credits">
+      Map data from{" "}
+      <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Relief uses
+      USGS elevation data via{" "}
+      <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">
+        Mapzen Terrain Tiles
+      </a>
+      .
+    </p>
+  </div>
+</Layout>

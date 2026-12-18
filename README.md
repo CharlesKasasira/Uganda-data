@@ -2,6 +2,12 @@
 
 This repository contains curated JSON datasets for Uganda's administrative geography, population context, tourism assets, and currency. The files are intended for developers, analysts, researchers, civic technology teams, and data visualization projects that need structured Uganda reference data.
 
+## Preview the website
+
+The Astro site builds its pages from the JSON in `data/`. With Node.js 22.23.4 or newer, run `npm ci` and `npm run dev`, then open the local URL printed by Astro. The main sections are `/districts/`, `/currency/` and `/downloads/`.
+
+Run `npm run build` to generate the static site in `dist/`. The build also publishes each curated dataset at `/data/uganda-*.json`. Run `npm run preview` to inspect that build locally.
+
 ## Featured Files
 
 ### `data/uganda-districts.json`
